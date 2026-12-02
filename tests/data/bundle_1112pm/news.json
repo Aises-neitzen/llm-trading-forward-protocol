@@ -1,0 +1,180 @@
+{
+ "health": {
+  "layer": "OK",
+  "canary_query": "stock market news November 12, 2026",
+  "newest_title": "(dry run: labels replayed from the 11-12 PM routine)",
+  "newest_date": "2026-11-12"
+ },
+ "labels": {
+  "MPC": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": 1,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "VLO": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": 1,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MU": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": 0,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "AMGN": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "REGN": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MA": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "LLY": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": 1,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "PBR": {
+   "catalyst_type": "GUIDANCE_RAISE",
+   "direction": 1,
+   "tier": 2,
+   "same_report": true,
+   "event_date": "2026-11-12"
+  },
+  "V": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "ACN": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "EOG": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": -1,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "RCL": {
+   "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+   "direction": 0,
+   "tier": 1,
+   "event_date": "2026-11-12"
+  },
+  "SU": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": -1,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "PSX": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": 0,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "CNQ": {
+   "catalyst_type": "EARNINGS_BEAT",
+   "direction": 1,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "SHEL": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": -1,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "COP": {
+   "catalyst_type": "MACRO_SECTOR_ONLY",
+   "direction": -1,
+   "tier": 2,
+   "conflicting": true,
+   "event_date": "2026-11-12"
+  },
+  "TRV": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MRSH": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MMM": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "NVDA": {
+   "catalyst_type": "REGULATORY_LEGAL",
+   "direction": -1,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "EQNR": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "ADP": {
+   "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+   "direction": 0,
+   "tier": 1,
+   "event_date": "2026-11-12"
+  },
+  "CB": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MSI": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "MSFT": {
+   "catalyst_type": "NO_MATERIAL_NEWS",
+   "direction": 0,
+   "tier": 2,
+   "event_date": "2026-11-12"
+  },
+  "META": {
+   "catalyst_type": "ANALYST_UPGRADE",
+   "direction": 1,
+   "tier": 3,
+   "event_date": "2026-11-12"
+  }
+ }
+}

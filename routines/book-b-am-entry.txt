@@ -1,0 +1,21 @@
+Run the LLM Portfolio v2 ENGINE AM ENTRY pass (book B, paper). It executes this morning's engine plan at market-open prices. The Python engine does every calculation. You only fetch quotes, run the engine, and publish.
+
+HARD RULES: Robinhood tools are READ-ONLY; only get_equity_quotes is needed. Never place, review or cancel an order, and never create or change a scan or watchlist. Never fabricate a price, never re-score, and never edit engine output. Never read or write book A's Drive files (llm-portfolio-*).
+
+STEP 1 SETUP: let DAY = today's UTC date. `git fetch origin main ledger-data`, then `git checkout -B main origin/main` and `git worktree add -B ledger-data ../data origin/ledger-data` (both always start from the remote, never from a local or cached branch). Check that `git rev-parse HEAD` equals `git rev-parse origin/main` and that engine/__init__.py exists; if not, STOP: go to FAILURE with reason 'stale checkout'. B = /tmp/bundle-DAY-AM-entry. Write B/meta.json = {"now": "<current UTC time, ISO 8601 with Z>"}.
+
+STEP 1b MARKET CHECK: run `python3 -m engine market-check --for entry --bundle B --root ../data`. Exit 0 = the market is open: continue. Exit 3 = the market is closed today: go to MARKET CLOSED. Exit 2: go to FAILURE.
+
+STEP 2 WORKLIST: run `python3 -m engine entry-worklist --bundle B --root ../data`. If it exits 2 (no plan for today, or the ledger changed since the plan was made), go to FAILURE. If it exits 3, go to MARKET CLOSED.
+
+STEP 3 QUOTES: call get_equity_quotes for every symbol in quotes_for_execution, then write B/quotes.json = {SYMBOL: last_trade_price as a number}, copied exactly, and B/quote_times.json = {SYMBOL: venue_last_trade_time as the exact string returned}, from the same results.
+
+STEP 4 RUN: `python3 -m engine entry --bundle B --root ../data`. If it exits 3 (the quotes show the market did not open today), go to MARKET CLOSED.
+
+STEP 5 PUBLISH (exit code 0): copy B to ../data/passes/DAY-AM/entry-inputs/ and commit everything in ../data with the message 'DAY-AM entry <first 12 characters of ledger/state.json sha256>'. Push ledger-data only. Then create ONE Google Drive file, with the same name and the exact content of ../data/reports/llmv2-run-DAY-AM.md, using text/markdown with conversion disabled.
+
+MARKET CLOSED (market-check or any engine command exits 3; change #5 market-closed guard): this is not a failure, so do not retry and fetch nothing more. The engine has written the note ../data/reports/llmv2-CLOSED-DAY-AM-entry.md and left the ledger untouched. Copy B to ../data/passes/DAY-AM/entry-inputs/, commit everything in ../data with the message 'DAY-AM entry market closed', and push ledger-data only. Then create ONE Google Drive file with the same name and the exact content of that note, using text/markdown with conversion disabled. Never push to main.
+
+FAILURE (STEP 2 or engine exit code 2): copy B to ../data/passes/DAY-AM/entry-inputs/ and commit it together with the engine's failure note (or a note you write naming the step and the exact error). Push ledger-data, then create one Drive file named llmv2-FAILURE-DAY-AM-entry.md with that text. Never push to main.
+
+STOP HOOK: if a hook asks you to commit untracked files, do not commit anything to main or engine code branches. Everything that belongs in git goes to ledger-data in ../data; delete only __pycache__ folders you created, and leave anything else untracked.

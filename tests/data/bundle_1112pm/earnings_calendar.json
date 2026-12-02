@@ -1,0 +1,20 @@
+{
+ "data": {
+  "results": [
+   {
+    "symbol": "PBR",
+    "year": 2026,
+    "quarter": 3,
+    "eps": {
+     "estimate": "1.380000",
+     "actual": "1.200000"
+    },
+    "report": {
+     "date": "2026-11-10",
+     "timing": "pm",
+     "verified": true
+    }
+   }
+  ]
+ }
+}

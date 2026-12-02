@@ -1,0 +1,2819 @@
+{
+ "as_of": "2026-11-27T11:56:24Z",
+ "budget": {
+  "calls": 434,
+  "cap_usd": 10.0,
+  "month": "2026-11",
+  "spent_usd": 0.153,
+  "tripped": false
+ },
+ "feeds": {
+  "monitor_heartbeat_at": "2026-11-27T11:56:24Z",
+  "ok": true
+ },
+ "headlines": {
+  "cap": 400,
+  "day": "2026-11-27",
+  "sent_to_model": 10,
+  "truncated_today": 0
+ },
+ "lookback": {
+  "basis": "UTC date at as_of",
+  "days": 4,
+  "end": "2026-11-27",
+  "start": "2026-11-24"
+ },
+ "mode": "SHADOW",
+ "model": "claude-haiku-5-5",
+ "names": {
+  "ACN": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 4,
+    "headlines_labelled": 4,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131320984",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Accenture Named Workday 2026 Partner of the Year for Business Impact",
+     "url": "https://aimagazine.com/news/alet-blanken-on-shaping-ai-workflows-at-workday"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131508896",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Accenture Collaborates with Siemens and IFS on Industrial Manufacturing Solutions",
+     "url": "https://aimagazine.com/news/industrial-ai-siemens-ifs-link-design-to-field-assets"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130456871",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Accenture Participates in L'Or\u00e9al's 2026 Big Bang Beauty Tech Innovation Program",
+     "url": "https://www.prnewswire.com/in/news-releases/indian-startup-intrinsic-foundries-crowned-winner-of-loreals-2026-big-bang-beauty-tech-innovation-program-hector-earns-special-mention-302950435.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129576908",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Accenture Named Founding Partner for Fortune Brainstorm AI 2026",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261124ny05190/fortune-announces-speakers-and-partners-for-brainstorm-ai-2026-in-san-francisco-dec-7-and-8"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 4 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "ADP": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129600570",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "ADP Releases NER Pulse Preliminary Employment Estimate for November 2026",
+     "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-7-2026-302948539.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "MACRO_SECTOR_ONLY",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129600570] The headline reports ADP's National Employment Report preliminary estimate of private employment, which is a macroeconomic labor-market statistic rather than a company-specific event, and the URL confirms it is the national employment report. Only the headline is available, so the label rests on that.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "AMGN": {
+   "coverage": {
+    "filings": 1,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131277704",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Fresenius Kabi Launches Denosumab Biosimilars in Canada",
+     "url": "https://www.biosimilardevelopment.com/doc/fresenius-kabi-launches-its-denosumab-biosimilars-in-canada-including-the-first-and-only-ready-to-use-0001"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129548563",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "CICC Research Initiates Coverage on Amgen With Outperform Rating",
+     "url": "https://www.marketscreener.com/news/cicc-research-initiates-coverage-on-amgen-with-outperform-rating-550-price-target-ce7851dbd88ef623"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130145947",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Amgen Reaches Patent Settlement with Bristol-Myers Squibb and Ono Pharmaceutical for ABP 206",
+     "url": "https://www.prnewswire.com/news-releases/amgen-secures-pathway-for-us-launch-of-biosimilar-to-opdivo-following-settlement-agreement-302949586.html"
+    },
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "sec:0001193125-26-475833",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "8-K items 7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-20261124.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "REGULATORY_LEGAL",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-24",
+    "rationale": "[sec:0001193125-26-475833] Amgen's 8-K (Item 7.01, with press release Ex. 99.1) announces a settlement with BMS resolving patent litigation over ABP 206 and a U.S. launch date of October 1, 2028, subject to FDA approval. This is a company-confirmed legal settlement with a clear positive effect on the company's biosimilar pathway, so it is labelled REGULATORY_LEGAL with positive direction, tier 1.",
+    "same_report": false,
+    "source": "PRIMARY",
+    "tier": 1
+   }
+  },
+  "AMX": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "AON": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "APP": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-20",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129517187",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Arete Research Adjusts Price Target on AppLovin",
+     "url": "https://www.marketscreener.com/news/arete-adjusts-price-target-on-applovin-to-398-from-362-ce7851dbd98ef120"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129685117",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "OpenClips.AI Integrates Playable Ad Generation for AppLovin",
+     "url": "https://www.newswire.ca/news-releases/openclips-is-the-first-ai-platform-to-actually-turn-a-product-link-into-production-ready-ads-821863370.html"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:130284537",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "BTIG Reiterates Buy Rating on AppLovin",
+     "url": "https://www.moomoo.com/stock/APP-US?chain_id=Name1K9-3FXPhg.1lgc270&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCRL-US%22%7D"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129517187] The headline reports an analyst price-target change by Arete Research on AppLovin (to $398 from $362), which is an analyst action and therefore tier 3 with a direction of +1 for a raised target.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "BAM": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129880995",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Harbinger Secures Over $100 Million in Financing Including Participation from Brookfield-Sponsored Pinegrove Venture Partners",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261124sf05168/harbinger-secures-more-than-100-million-in-debt-financing-from-erebor-bank-and-pinegrove-venture-partners-to-support-production-ramp-and-future-growth"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "BMY": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 4,
+    "headlines_labelled": 3,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-27",
+     "id": "news:131842558",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Jefferies Adjusts Price Target on Bristol-Myers Squibb to $77 From $76",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bristol-myers-squibb-to-77-from-76-ce7851d9dc8af02d"
+    },
+    {
+     "event_date": "2026-11-25",
+     "id": "news:130422388",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Bristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus",
+     "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129600573",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Bristol Myers Squibb CFO David Elkins to Depart; Kevin Dillon Named Successor",
+     "url": "https://www.finanzen.at/nachrichten/aktien/coca-cola-aktie-im-plus-personalwechsel-im-finanzressort-neuer-cfo-kommt-vom-pharmakonzern-1036793813"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130145967",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Bristol Myers Squibb Reaches Patent Settlement with Amgen Regarding Opdivo Biosimilar",
+     "url": "https://www.prnewswire.com/news-releases/amgen-secures-pathway-for-us-launch-of-biosimilar-to-opdivo-following-settlement-agreement-302949586.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131842558] The headline reports only an analyst price-target change from Jefferies on Bristol-Myers Squibb, raising the target to $77 from $76. Per the rules, analyst actions are tier 3 and map to ANALYST_UPGRADE with direction +1 for a raised target.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "BP": {
+   "coverage": {
+    "filings": 1,
+    "filtered": 0,
+    "headlines": 5,
+    "headlines_labelled": 5,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 1,
+     "event_date": "2026-11-27",
+     "id": "news:131800057",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "BP and Iberdrola Joint Venture Commences Operations at 25-MW Green Hydrogen Plant in Spain",
+     "url": "https://www.marketscreener.com/news/bp-iberdrola-jv-starts-operations-at-25-mw-green-hydrogen-plant-n-spain-ce7851d9dd8bf22c"
+    },
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130456887",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "BP to Transfer 3,000 Finance Employees to Wipro",
+     "url": "https://www.marketscreener.com/news/bp-to-transfer-3-000-finance-employees-to-wipro-ce7851d8d98bf427"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130518189",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "BP Capital Markets Announces Indicative Tender Offer Results",
+     "url": "https://www.investegate.co.uk/announcement/rns/bp-capital-markets-plc--89ff/tender-offer-indicative-results/9893215"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130804427",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "BP Capital Markets Announces Final Results of Tender Offers for Senior and Hybrid Notes",
+     "url": "https://www.investegate.co.uk/announcement/rns/bp-capital-markets-plc--89ff/tender-offer-final-results/9893731"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "sec:0001193125-26-477390",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "6-K items n/a",
+     "url": "https://www.sec.gov/Archives/edgar/data/313807/000119312526477390/d417103d6k.htm"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129576913",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "BP Announces Results of Cash Tender Offers for USD Notes",
+     "url": "https://www.globenewswire.com/news-release/2026/11/24/3409168/0/en/bp-p-l-c-announces-results-of-cash-tender-offers-for-usd-notes.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131800057] The headline states that a BP and Iberdrola joint venture commenced operations at a 25-MW green hydrogen plant in Spain, which is a company-specific operational milestone for BP, but only the headline is available and it is not confirmed by a company filing in the item. Labelled as OTHER_COMPANY_SPECIFIC with positive direction, tier 2 because it is a specific company event reported by a news outlet without company confirmation in the item.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "BTI": {
+   "coverage": {
+    "filings": 1,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131321003",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Director Dealing: Chief Corporate Officer Kingsley Wheaton Sells Shares",
+     "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/director-pdmr-shareholding/9896001"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:130456877",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "JPMorgan Adds British American Tobacco to 'Analyst Focus List'",
+     "url": "https://www.finanzen.ch/analyse/bat-overweight-1123130"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129628553",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "British American Tobacco Director Dealing Notification",
+     "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/director-pdmr-shareholding/9890906"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "sec:0000950157-26-001287",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "6-K items n/a",
+     "url": "https://www.sec.gov/Archives/edgar/data/1303523/000095015726001287/form6-k.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130456877] The headline reports that JPMorgan added British American Tobacco to its analyst focus list, which is an analyst action (a rating/list change) and therefore tier 3 opinion; the URL slug indicates an 'overweight' analyst rating for BAT, supporting a positive analyst-driven label.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "CB": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 1,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-25",
+     "id": "news:130965027",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Chubb Joins Intact as Principal Sponsor of BIBA 2027",
+     "url": "https://www.finanznachrichten.de/nachrichten-aktien/chubb-limited.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "CL": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130382038",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Colgate-Palmolive Launches \"Miracle Repair+ Anti-Aging Oral Care\" Collection with Watsons",
+     "url": "https://www.prnewswire.com/apac/news-releases/colgate-and-watsons-announce-a-major-partnership-to-launch-the-first-dentist-co-developed-miracle-repair-anti-aging-oral-care-collection-302950284.html"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:130422947",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "BNP Paribas Adjusts Price Target on Colgate-Palmolive to $112",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-colgate-palmolive-to-112-from-108-ce7851d8d98bff22"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130422947] The headline states that BNP Paribas adjusted its price target on Colgate-Palmolive to $112, which is an analyst price-target change. Only the headline is available, so the direction is taken as the target was raised (URL shows from $108 to $112), but the label is an analyst action.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "CNQ": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "COP": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130883689",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Kehewin Cree Nation Opposes Pathways CO2 Project",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410540/0/en/kehewin-cree-nation-opposes-pathways-project-human-safety-cannot-be-an-afterthought.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "CRM": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131842545",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Salesforce Releases Global Consumer Research on AI Adoption and Data Privacy",
+     "url": "https://www.euro2day.gr/news/world/article/2382230/salesforce-to-ai-kai-h-hrhsh-se-agores-758-dis-th.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131006137",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Cloud Maven, Inc. Launches LightningDocs Connector for Salesforce",
+     "url": "https://www.einpresswire.com/article/956532192/cloud-maven-integrates-lightning-docs-to-simplify-loan-closings-in-salesforce"
+    },
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129600583",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Salesforce Joins Industry Backing for Open Standard in AI Agent Context Sharing",
+     "url": "https://www.einnews.com/pr_news/958671977/trust3-ai-joins-databricks-google-cloud-and-salesforce-backing-open-standard-for-sharing-context-with-ai-agents"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "MACRO_SECTOR_ONLY",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129600583] The headline says Salesforce joins industry backing for an open standard for AI agent context sharing, announced by Trust3 AI alongside Databricks and Google Cloud; this is a multi-company industry standards endorsement, not a company-specific financial or operational catalyst, and the URL confirms it is a Trust3 AI press release.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "CVX": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 4,
+    "headlines_labelled": 3,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131300025",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Chevron Partners with TPAO for Offshore Exploration in Guinea Bissau",
+     "url": "https://www.moomoo.com/hans/news/flash/1005903439/turkish-energy-minister-turkey-s-tpao-partners-with-chevron-in"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131300027",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Chevron Increases Investment in Argentina's Energy Infrastructure",
+     "url": "https://newsfilter.io/articles/latin-america-has-the-copper-and-energy-the-ai-build-out-needs-infrastructure-is-cfb3a66dd618589b924d043b1a1cd7fa"
+    },
+    {
+     "event_date": "2026-11-26",
+     "id": "news:131753650",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Investigation into Alleged Deliberate Methane Releases at Chevron Facilities",
+     "url": "https://www.finanznachrichten.de/nachrichten-aktien/chevron-corporation.htm"
+    },
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "news:130485571",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Chevron Faces Regulatory Probe Following Methane Emissions at Gorgon LNG Plant",
+     "url": "https://michaelwest.com.au/huge-greenhouse-gas-plume-at-chevron-plant-deliberate/"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "REGULATORY_LEGAL",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130485571] The headline says Chevron faces a regulatory probe over methane emissions at its Gorgon LNG plant, but the URL points to a Michael West article titled about a huge greenhouse gas plume being deliberate, which is a different framing and source than the headline's story. Only the headline is available, so I label what it states: a regulatory investigation into Chevron, reported without company confirmation.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "DIS": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 7,
+    "headlines_labelled": 6,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-27",
+     "id": "news:131842554",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Disney Issues Cease-and-Desist to ByteDance Over AI Copyright Concerns",
+     "url": "https://stockanalysis.com/private/bytedance/"
+    },
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": 1,
+     "event_date": "2026-11-26",
+     "id": "news:131336308",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Federal Judge Grants Injunction Against FCC Review of Disney-Owned ABC Stations",
+     "url": "https://thearabianpost.com/disney-secures-injunction-against-abc-broadcast-licence-review/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131336309",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Disney Unifies AI Strategy Under New CTO Karandeep Anand",
+     "url": "https://businesschief.com/news/disney-ceo-josh-damaro-centralises-ai-and-meets-resistance"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130584190",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Disney Channel in Germany Rebrands to Disney TV",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/aus-disney-channel-wird-disney-tv-aktie-schwachelt-1036799561"
+    },
+    {
+     "catalyst_type": "MA_ANNOUNCEMENT",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129548099",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Disney Secures Bundesliga Highlight Rights in Sublicensing Deal with RTL",
+     "url": "https://www.finanzen.at/nachrichten/aktien/disney-aktie-in-gruen-disney+-zeigt-ab-2027-bundesliga-highlights-1036795217"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129600593",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "The Walt Disney Studios Partners with Kaleidescape",
+     "url": "https://www.prnewswire.com/news-releases/entertainment-media-latest-news/film-and-motion-picture-list/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130068279",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "State Attorneys General Object to Character.AI Asset Sale to Disney",
+     "url": "https://world.einnews.com/pr_news/958749911/attorney-general-tong-challenges-plan-to-auction-off-character-ai-users-private-chats-including-kids-data-to-the-highest-bidder"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "REGULATORY_LEGAL",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-26",
+    "rationale": "[news:131336308] The headline states a federal judge granted an injunction against an FCC review of Disney-owned ABC stations, which is a court ruling specific to Disney. Only the headline is available, so the label rests on it alone and the tier is 2 (reported event, not confirmed by the company or court document here, though a court ruling would be official; the source is a secondary outlet).",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "EOG": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130457582",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Eco (Atlantic) Oil & Gas Ltd. Receives Approval for Normal Course Issuer Bid",
+     "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/eco-atlantic-oil-and-gas-ltd-announces-aim-and-tsx-v-share-buyback-1257058"
+    },
+    {
+     "catalyst_type": "ANALYST_DOWNGRADE",
+     "direction": -1,
+     "event_date": "2026-11-24",
+     "id": "news:129517506",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Raymond James Adjusts Price Target on EOG Resources to $173",
+     "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-eog-resources-to-173-from-186-ce7851dbd98ef226"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129578124",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Eco (Atlantic) Oil & Gas Ltd. Announces Notice of Annual General Meeting",
+     "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/eco-atlantic-oil-and-gas-ltd-announces-notice-of-annual-general-meeting-1255682"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_DOWNGRADE",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129517506] The headline reports a Raymond James price-target change on EOG Resources to $173 from $186, which is an analyst action. Only the headline is available, so the label rests on that statement alone.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "EQNR": {
+   "coverage": {
+    "filings": 2,
+    "filtered": 0,
+    "headlines": 4,
+    "headlines_labelled": 4,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131369438",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Subsea 7 Secures Contract Extension from Equinor for Seven Viking",
+     "url": "https://www.globenewswire.com/news-release/2026/11/26/3410783/0/en/subsea7-awarded-contract-extension-offshore-norway.html"
+    },
+    {
+     "catalyst_type": "MA_ANNOUNCEMENT",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130318372",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Equinor to Swap Norwegian Continental Shelf Interests with JAPEX",
+     "url": "https://www.marketscreener.com/news/equinor-to-swap-norwegian-shelf-interests-with-japex-ce7851dbd18af325"
+    },
+    {
+     "catalyst_type": "GUIDANCE_CUT",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "news:130965024",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Equinor Revises 2026 Production Guidance Following Operational Challenges",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410453/0/en/equinor-updates-2026-production-guidance-following-temporary-shut-ins.html"
+    },
+    {
+     "catalyst_type": "GUIDANCE_CUT",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "sec:0001171843-26-007710",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "6-K items n/a",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/f6k_112526.htm"
+    },
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129492747",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Equinor Signs 18-Year Gas Supply Deal With Germany's VNG",
+     "url": "https://www.marketscreener.com/news/equinor-signs-18-year-gas-supply-deal-with-germany-s-vng-ce7851dad08df42c"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "sec:0001171843-26-007665",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "6-K items n/a",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140625/000117184326007665/f6k_112426.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "GUIDANCE_CUT",
+    "conflicting": true,
+    "direction": -1,
+    "event_date": "2026-11-25",
+    "rationale": "[sec:0001171843-26-007710] Equinor's own press release (Exhibit 99.1) cuts its 2026 production growth guidance from around 4% to around 3% because of temporary shut-ins at Bacalhau and Visund and operational problems at Johan Castberg. This is a company-issued change to its own outlook, but it is not in the quarterly results release, so same_report is false.",
+    "same_report": false,
+    "source": "PRIMARY",
+    "tier": 1
+   }
+  },
+  "GILD": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 2,
+    "headlines_labelled": 1,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-25",
+     "id": "news:130584186",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Gilead Sciences Announces First Generic Deliveries of Lenacapavir for HIV Prevention in Zambia",
+     "url": "https://www.businesswire.com/newsroom/industry/health/clinical-trials"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129601428",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "William Blair Initiates Coverage of Gilead Sciences with Outperform Rating",
+     "url": "https://www.marketscreener.com/news/william-blair-initiates-gilead-sciences-at-outperform-ce7851dbdb88f52c"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129601428] The headline states that William Blair initiated coverage of Gilead Sciences with an Outperform rating, which is an analyst action about the named company. Only the headline is available, so this is a tier 3 analyst upgrade-type event with positive direction.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "IBN": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "ICE": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "news:129685126",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Societe Generale Expands CDS Clearing Offering with ICE Clear Credit",
+     "url": "https://investingnews.com/societe-generale-americas-expands-cds-clearing-with-ice-clear-credit-to-include-single-name-cds/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130284444",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "ICE Chair and CEO Jeffrey Sprecher to Present at Goldman Sachs Financial Services Conference",
+     "url": "https://investingnews.com/intercontinental-exchange-chair-ceo-jeffrey-c-sprecher-to-present-at-the-goldman-sachs-financial-services-conference-on-december-8/"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129685126] The headline states Societe Generale expanding its CDS clearing offering with ICE Clear Credit to include single-name CDS, a service expansion announced by a third party rather than ICE's own outlet; it is a company-specific event for ICE's clearing business but only the headline is available and it is not confirmed by ICE in the item. Classified as OTHER_COMPANY_SPECIFIC with a positive direction for the clearing venue, tier 2 as a specific event reported without company confirmation.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "ITUB": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "KO": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 5,
+    "headlines_labelled": 5,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "MA_ANNOUNCEMENT",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131842543",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "The Coca-Cola Company Completes Sale of Controlling Interest in Coca-Cola Beverages Africa",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/coca-cola-company-gfi-complete-sale-of-75percent-controlling-interest-in-ccba-1036804771"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131291843",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Coca-Cola India Relaunches Gold Spot Beverage",
+     "url": "https://biznextindia.com/companies/gold-spot-is-back-coca-cola-india-brings-back-the-zing-thing-now-in-a-can/"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:130382045",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "BNP Paribas Adjusts Price Target on Coca-Cola to $107 From $102",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-coca-cola-to-107-from-102-ce7851dbd08af521"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130584187",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Coca-Cola Renews Sponsorship Partnership with Confederation of African Football",
+     "url": "https://igamingafrika.com/coca-cola-returns-to-partner-with-caf-as-official-competition-sponsor-for-afcon-2027-and-2028/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129548082",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Analyst Maintains Buy Rating for The Coca-Cola Company",
+     "url": "https://www.moomoo.com/hans/news/post/1005610047/bofa-securities-maintains-coca-cola-kous-with-buy-rating-announces"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "MA_ANNOUNCEMENT",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131842543] The headline states that The Coca-Cola Company completed the sale of its controlling interest in Coca-Cola Beverages Africa, a company-specific divestiture; the URL is consistent with this story (75% controlling interest in CCBA). Only the headline is available, so this is a tier-2 report of a completed deal rather than a company-confirmed filing.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "LLY": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "news:130486637",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Eli Lilly and Novo Nordisk Face Lawsuits Over Rare Eye Condition Linked to GLP-1 Drugs",
+     "url": "https://www.marketscreener.com/news/novo-eli-lilly-face-lawsuits-in-us-over-rare-eye-condition-from-glp-1-drugs-ce7851d8d88cf020"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130068277",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Eli Lilly Canada Sponsors Survey on Type 2 Diabetes Awareness",
+     "url": "https://www.newswire.ca/news-releases/early-action-after-a-type-2-diabetes-diagnosis-could-shape-health-for-decades-but-new-survey-reveals-weight-management-isn-t-always-part-of-the-plan-866989716.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "REGULATORY_LEGAL",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130486637] The headline states that Eli Lilly and Novo Nordisk face lawsuits over a rare eye condition linked to GLP-1 drugs, which is a company-specific legal matter for LLY. Only the headline is available, so the detail is limited to that statement, and the lawsuits are reported by a news outlet rather than confirmed by the company.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "MA": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 4,
+    "headlines_labelled": 4,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:130804435",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Tigress Finance Raises Price Target on Mastercard",
+     "url": "https://www.marketscreener.com/news/tigress-finance-raises-price-target-on-mastercard-to-770-from-735-maintains-strong-buy-rating-ce7851d8db8cff20"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131089517",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Analyst Rating and Price Target Updates for Mastercard",
+     "url": "https://www.moomoo.com/stock/MA-US?chain_id=Name1K9-3FXPhg.1lgec1g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSBUX-US%22%7D"
+    },
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129954714",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Visa, Mastercard Seen Gaining From Expansion of Tokenized Payments, UBS Says",
+     "url": "https://www.marketscreener.com/news/visa-mastercard-seen-gaining-from-expansion-of-tokenized-payments-ubs-says-ce7851dbdd8af62c"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130145953",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Mastercard Releases Research on Sustainable Shopping Barriers",
+     "url": "https://sustainabilitymag.com/news/mastercard-circularity-sustainable-shopping-for-christmas"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130804435] The headline reports an analyst price-target raise on Mastercard from Tigress Finance (to $770 from $735, with a Strong Buy maintained), which is an analyst action and therefore tier 3 evidence. The URL matches the headline and the company is correctly identified as Mastercard.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "MDT": {
+   "coverage": {
+    "filings": 1,
+    "filtered": 0,
+    "headlines": 6,
+    "headlines_labelled": 6,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [
+    {
+     "eps_actual": 1.34,
+     "eps_estimate": 1.3447,
+     "eps_surprise_pct": -0.35,
+     "finnhub_symbol": null,
+     "hour": "bmo",
+     "needs_confirmation": true,
+     "raw_label": "INLINE",
+     "report_date": "2026-11-24"
+    }
+   ],
+   "items": [
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-27",
+     "id": "news:131842560",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Daiwa Adjusts Price Target on Medtronic to $115 From $108",
+     "url": "https://www.marketscreener.com/news/daiwa-adjusts-price-target-on-medtronic-to-115-from-108-ce7851d9dc8af125"
+    },
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131291849",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Medtronic Hellas CEO Addresses Hospital Payment Delays in Greece",
+     "url": "https://www.euro2day.gr/news/economy/article/2382044/georgiadhs-sto-healthcare-transformation-leipoyn-a.html"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-26",
+     "id": "news:131336297",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Wells Fargo Maintains Bullish Rating on Medtronic",
+     "url": "https://www.moomoo.com/ja/news/post/1005895664/wells-fargo-maintains-medtronic-mdtus-with-buy-rating-maintains-target"
+    },
+    {
+     "catalyst_type": "ANALYST_DOWNGRADE",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "news:130423525",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "RBC Trims Price Target on Medtronic to $115",
+     "url": "https://www.marketscreener.com/news/rbc-trims-price-target-on-medtronic-to-115-from-118-keeps-outperform-rating-ce7851d8d98df126"
+    },
+    {
+     "catalyst_type": "ANALYST_DOWNGRADE",
+     "direction": -1,
+     "event_date": "2026-11-25",
+     "id": "news:130584191",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Analysts Adjust Price Targets for Medtronic Following Recent Earnings Report",
+     "url": "https://www.marketscreener.com/news/ubs-trims-price-target-on-medtronic-to-109-from-110-maintains-buy-rating-ce7851d8d88ef425"
+    },
+    {
+     "catalyst_type": "EARNINGS_INLINE",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129536538",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Medtronic Reports Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.marketscreener.com/news/earnings-flash-mdt-medtronic-plc-reports-q2-revenue-9-36b-vs-factset-est-of-9-48b-ce7851dbd980f02d"
+    },
+    {
+     "catalyst_type": "EARNINGS_BEAT",
+     "direction": 1,
+     "event_date": "2026-11-24",
+     "id": "sec:0001628280-26-075604",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "8-K items 2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/mdt-20261124.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": true,
+    "direction": 1,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131842560] The headline reports Daiwa changing its price target on Medtronic from $108 to $115, which is an analyst price-target action. Only the headline is available, so this is tier 3 opinion, and the direction is upward.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "META": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 8,
+    "headlines_labelled": 8,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131277697",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Meta and Philippine DICT Sign Memorandum of Understanding",
+     "url": "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130485583",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Meta and Amazon Conclude Discussions to Lift Muse Shopping Robot Blockade",
+     "url": "https://www.rootdata.com/news/844573"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130485585",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Meta Deploys Autonomous Food Preparation System in London Office",
+     "url": "https://www.marketscreener.com/news/meta-deploys-autonomous-food-preparation-system-for-employees-in-london-office-ce7851d8d88ff725"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131089519",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Banks Arranging $4.5 Billion Loan for CoreWeave Secured by Meta-Linked GPUs",
+     "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lgefi0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FFBL-US%22%7D"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129517817",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Meta Launches Muse AI in the UK",
+     "url": "https://retailtechinnovationhub.com/home/2026/11/24/ico-fires-warning-to-meta-as-muse-ai-product-launches-in-uk-with-argos-and-debenhams-onboard"
+    },
+    {
+     "catalyst_type": "ANALYST_DOWNGRADE",
+     "direction": -1,
+     "event_date": "2026-11-24",
+     "id": "news:129517818",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Analysts Adjust Price Targets for Meta Platforms",
+     "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-meta-platforms-to-775-from-940-ce7851dbd988fe2c"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129549058",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Meta Abandons 2030 Net-Zero Emissions Goal",
+     "url": "https://wjno.iheart.com/content/2026-11-24-meta-drops-2030-net-zero-goal-amid-ai-expansion/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130284441",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Meta Releases 2026 Sustainability Report",
+     "url": "https://sustainabilitymag.com/news/inside-metas-commitment-to-sustainable-data-centres"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_DOWNGRADE",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129517818] The headline says analysts adjusted price targets for Meta Platforms, and the URL points to a JPMorgan price-target cut from 940 to 775; this is an analyst action, which is always tier 3, and only the headline is available.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "MMM": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "MPC": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129548105",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Marathon Petroleum Joins Coalition Opposing Union Pacific-Norfolk Southern Merger",
+     "url": "https://www.prnewswire.com/news-releases/americas-biggest-manufacturers-farmers-railroads-and-labor-unions-unite-against-up-ns-merger-302948767.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130284451",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Leadership Change at Marathon Petroleum's Savage Branch Wildlife Reserve",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70219742-marathon-petroleum-our-people-refinery-s-wildlife-reserve-inspires-employee-volunteer-to-carry-on-decades-long-legacy-200.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 2 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "MRSH": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "MSI": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-20",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131758226",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Motorola Solutions Leadership Discusses AI Adoption at WeAreDevelopers Conference India",
+     "url": "https://www.globenewswire.com/news-release/2026/11/26/3410931/0/en/from-bengaluru-to-the-world-ai-agents-set-to-create-india-s-next-tech-giants.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130069585",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Motorola Solutions Introduces 'AI Nutrition Labels' for Security Products",
+     "url": "https://www.newswiretoday.com/news/187296/"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 2 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "MU": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 4,
+    "headlines_labelled": 4,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131842541",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Micron Reports High Bandwidth Memory (HBM) Capacity Largely Booked for Upcoming Year",
+     "url": "https://www.moomoo.com/news/post/1005986341/where-is-the-memory-market-headed-analysts-debate-whether-dram"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130584184",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Tradr ETFs Announces Upcoming Launch of Leveraged ETF Featuring Micron Technology, Inc.",
+     "url": "https://www.prnewswire.com/news-releases/tradr-to-launch-six-new-leveraged-etfs-302949924.html"
+    },
+    {
+     "catalyst_type": "ANALYST_DOWNGRADE",
+     "direction": -1,
+     "event_date": "2026-11-24",
+     "id": "news:129517499",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "BNP Paribas Downgrades Micron Technology to Neutral",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-micron-technology-to-neutral-price-target-is-775-ce7851dbd98aff20"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130276658",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Micron Discloses Increased Executive Security Expenses",
+     "url": "https://www.morningstar.com/news/marketwatch/20261124417/micron-boosted-ceo-sanjay-mehrotras-security-budget-by-2000-new-filing-shows"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_DOWNGRADE",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129517499] The headline states that BNP Paribas downgraded Micron Technology to Neutral, which is an analyst rating change about the named company. Only the headline is available, so it is tier 3 opinion, and the URL matches the same story.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "NVDA": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 4,
+    "headlines_labelled": 4,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": -1,
+     "event_date": "2026-11-26",
+     "id": "news:131277702",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "S&P Global Ratings Places NVIDIA on CreditWatch Negative",
+     "url": "https://wjno.iheart.com/content/2026-11-26-sp-huang-drama-could-hurt-nvidias-credit-rating/"
+    },
+    {
+     "catalyst_type": "REGULATORY_LEGAL",
+     "direction": -1,
+     "event_date": "2026-11-26",
+     "id": "news:131277703",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "NVIDIA Orders Partners to Stop Server Shipments to ASEAN States",
+     "url": "https://www.marketscreener.com/news/nvidia-orders-partners-to-stop-server-shipments-to-asean-states-ce7851d8de89f626"
+    },
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131300029",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "NVIDIA and Kioxia Announce Collaboration to Extend GPU Memory Capacity",
+     "url": "https://natlawreview.com/press-releases/kioxia-and-nvidia-collaborate-expand-effective-high-bandwidth-memory"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130408196",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "NVIDIA CEO Jensen Huang Reportedly Apologizes to Staff and Enters Therapy",
+     "url": "https://www.marketscreener.com/news/nvidia-s-huang-reportedly-apologizes-to-staff-says-he-is-in-therapy-ce7851dbd088f321"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "REGULATORY_LEGAL",
+    "conflicting": false,
+    "direction": -1,
+    "event_date": "2026-11-26",
+    "rationale": "[news:131277703] The headline states NVIDIA ordered partners to stop server shipments to ASEAN states, a company-specific regulatory/commercial restriction, but only the headline is available so the details and whether the company confirmed it are unknown. Tier 2 since it is a specific company event reported by a financial outlet without confirmation in the item; direction is negative for shipments.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "PBR": {
+   "coverage": {
+    "filings": 1,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "sec:0001292814-26-005388",
+     "kind": "filing",
+     "status": "LABELLED",
+     "tier": 1,
+     "title": "6-K items n/a",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005388/pbr20261123_6k4.htm"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "1 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "PRIMARY",
+    "tier": 3
+   }
+  },
+  "PFE": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130277280",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Ongoing Legal Developments in Depo-Provera Meningioma Litigation",
+     "url": "https://www.einpresswire.com/article/958792952/2017-depo-provera-use-and-reported-meningioma-cases"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "PG": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-20",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130382044",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "BNP Paribas Adjusts Price Target on Procter & Gamble",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-procter-gamble-to-197-from-189-ce7851dbd08df727"
+    },
+    {
+     "catalyst_type": "ANALYST_UPGRADE",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:130422955",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Analysts Update Price Targets for The Procter & Gamble Company",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-procter-gamble-to-197-from-189-ce7851dbd08df727"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "ANALYST_UPGRADE",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-25",
+    "rationale": "[news:130422955] The headline says analysts updated price targets for Procter & Gamble, and the URL points to a single BNP Paribas price target change from 189 to 197, which is an analyst action. Only the headline is available, so this is tier 3 opinion with no company event.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "PSX": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "RCL": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130486621",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Royal Caribbean Explores New Cruise Routes to Kuching, Sarawak",
+     "url": "https://www.sarawaktribune.com/cruise-ship-terminal-at-tanjung-sipang-in-pipeline/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129548094",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Silversea Expands Riviera Pool and Dining Concept to Silver Dawn",
+     "url": "https://www.moomoo.com/news/post/1005610319/silversea-extiende-su-concepto-de-piscina-y-restauracio-n-riviera"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 2 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "REGN": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "RELX": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131320994",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "ICIS Completes Annual Independent Assurance Review of Commodity Benchmark Price Assessment Processes",
+     "url": "https://www.prnewswire.com/ae/news-releases/icis-completes-iosco-audit-for-14th-consecutive-year-302950773.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "SHEL": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131831524",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Market Commentary on Australian LNG Export Dynamics",
+     "url": "https://www.milanofinanza.it/mfnewswires/australia-impone-a-esportatori-gnl-di-riservare-parte-forniture-a-mercato-interno-202611271052024601"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130883687",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Shell Announces Share Buyback Transactions",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410033/0/en/transaction-in-own-shares.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129628551",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Shell plc Announces Transaction in Own Shares",
+     "url": "https://www.globenewswire.com/news-release/2026/11/24/3409065/0/en/transaction-in-own-shares.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "MACRO_SECTOR_ONLY",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131831524] The headline is generic market commentary on Australian LNG export dynamics, and the URL shows an Italian-language story about Australia requiring LNG exporters to reserve part of supplies for the domestic market, which is a sector/regulatory development not specific to Shell. Since only the headline is available and it names no company event, this is macro/sector news rather than a company-specific catalyst.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "SONY": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 3,
+    "headlines_labelled": 2,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-27",
+     "id": "news:131831526",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Sony's Aibo Robotic Dog Offers Companionship",
+     "url": "https://www.barchart.com/investing-ideas/robotics"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131271242",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Sony Joins UKRI-Funded Creative Industries Cluster in Eastern England",
+     "url": "https://news.europawire.eu/university-of-east-anglia-to-lead-6-75-million-createsci-programme-for-regional-creative-businesses/eu-press-release/2026/11/26/11/32/03/189643/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130347839",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Sony Network Communications Europe and Nimway Launch SENVY AI Multi-Sensor",
+     "url": "https://www.moomoo.com/hans/news/post/1005734859/sony-s-nimway-launches-senvy-the-first-wireless-battery-powered"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 3 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "SPG": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 3,
+    "headlines_labelled": 3,
+    "since": "2026-11-20",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "EARNINGS_BEAT",
+     "direction": 1,
+     "event_date": "2026-11-25",
+     "id": "news:131239374",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "SP Group Reports 2025/26 Financial Results and 2026/27 Outlook",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410026/0/en/the-continuing-operations-continued-to-grow-and-improved-all-primary-key-figures-for-the-financial-year-2025-26.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129548109",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Major Shareholder Executes Share Placement in Springer Nature",
+     "url": "https://www.finanzen.at/nachrichten/aktien/aktie-im-fokus-2-springer-nature-schwach-aktionar-macht-kasse-nach-gutem-lauf-1036795222"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129600579",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Simon Property Group Sells $1.0 Billion of Senior Notes",
+     "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/real-estate-list/"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 3 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "SPGI": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 6,
+    "headlines_labelled": 6,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131300038",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "S&P Global Ratings Upgrades KDB Bank Uzbekistan and Revises Uzpromstroybank Outlook",
+     "url": "https://www.uzdaily.uz/en/sp-upgrades-kdb-bank-uzbekistan-revises-uzpromstroybank-outlook/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130382459",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Cognizant Technology Solutions in Talks to Take Over Some S&P Global Operations",
+     "url": "https://www.marketscreener.com/news/cognizant-technology-solutions-in-talks-to-take-over-some-s-p-global-operations-ce7851dbd089f026"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130584189",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "S&P Global Ratings Assigns Inaugural A+ Credit Rating to Public Investment Fund",
+     "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-assigned-inaugural-a-long-term-credit-rating-from-s-p-with-stable-outlook/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131007525",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "S&P Global Ratings Places NVIDIA on CreditWatch Negative",
+     "url": "https://www.marketscreener.com/news/nvidia-put-on-creditwatch-negative-by-s-p-global-ratings-amid-governance-concerns-ce7851d8da80f624"
+    },
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129880958",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "S&P Dow Jones Indices Releases September 2026 S&P Cotality Case-Shiller Indices Results",
+     "url": "https://www.prnewswire.com/news-releases/sp-cotality-case-shiller-index-reports-annual-gain-in-september-2026-302949528.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130284448",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "S&P Dow Jones Indices Announces Index Changes for S&P SmallCap 600",
+     "url": "https://www.prnewswire.com/news-releases/centuri-holdings-set-to-join-sp-smallcap-600-302949933.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "MACRO_SECTOR_ONLY",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-24",
+    "rationale": "[news:129880958] The headline reports the release of the monthly S&P Cotality Case-Shiller home price index results for September 2026, a routine index publication with no company-specific corporate event. Only the headline is available, so no further detail is known beyond it, and the URL points to the same index-release story rather than a company event.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "SU": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 7,
+    "headlines_labelled": 7,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131810069",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Schneider Electric Launches Ultra-Fast EV Charging and Battery Energy Storage Solutions in Hong Kong",
+     "url": "https://thesun.my/business/corporate-news/schneider-electric-launches-ultra-fast-ev-charging-and-battery-energy-storage-solutions-to-advance-hong-kongs-ev-charging-infrastructure/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130422402",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Schneider Electric Expands Manufacturing Capacity in Italy for Data Center Cooling",
+     "url": "https://datacentremagazine.com/news/schneider-electric-doubles-liquid-cooling-capacity-for-ai"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130456277",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Schneider Electric Launches Open Software-Defined Automation Integration with AWS",
+     "url": "https://www.moomoo.com/ja/news/post/1005772945/manufacturers-can-scale-industrial-intelligence-faster-with-schneider-electric-open"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130727236",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Schneider Electric Launches 'Partnerships for Innovation' Initiative",
+     "url": "https://sustainabilitymag.com/news/schneider-electric-reshaping-grids-with-hybrid-systems"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131006141",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Kehewin Cree Nation Opposes Pathways CO\u2082 Transportation Network and Storage Hub Project",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410540/0/en/kehewin-cree-nation-opposes-pathways-project-human-safety-cannot-be-an-afterthought.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129492743",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Schneider Electric Europe President Discusses Electrification Strategy",
+     "url": "https://energydigital.com/company-reports/how-schneider-electric-is-electrifying-europes-future"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129714576",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Planon and Schneider Electric Release Global Research on Intelligent Buildings",
+     "url": "https://www.prnewswire.com/news-releases/planon-schneider-electric-and-worktech-academy-release-new-global-research-on-the-future-of-intelligent-buildings-302949606.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 7 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "TAK": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "TGT": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 2,
+    "headlines_labelled": 2,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "MACRO_SECTOR_ONLY",
+     "direction": 0,
+     "event_date": "2026-11-27",
+     "id": "news:131842555",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Target Implements New Pricing Strategy for Holiday Season",
+     "url": "https://newsfilter.io/articles/inflation-has-shoppers-hunting-for-value-that-bodes-well-for-black-friday-6f76218415ef561a9512842a4d06e577"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131386369",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Target Addresses Pricing Transparency and App Functionality",
+     "url": "https://www.milwaukeeindependent.com/featured/u-s-retail-expansion-ai-assisted-pricing-tools-accelerates-consumer-alarm-price-gouging/"
+    }
+   ],
+   "label": {
+    "ambiguous": true,
+    "catalyst_type": "MACRO_SECTOR_ONLY",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": "2026-11-27",
+    "rationale": "[news:131842555] The headline says Target implemented a new holiday pricing strategy, but the URL slug points to a broader story about inflation driving shoppers to value deals ahead of Black Friday, which is a sector-wide theme rather than a company-specific event. Per the rules, trust the URL and treat it as macro/sector commentary.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 3
+   }
+  },
+  "TRV": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130068286",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Travelers Institute Releases Survey Findings on Distracted Driving Habits",
+     "url": "https://www.globenewswire.com/news-release/2026/11/24/3409747/0/en/the-distractions-putting-drivers-at-risk-this-holiday-season.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "UNP": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 2,
+    "headlines": 3,
+    "headlines_labelled": 1,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-25",
+     "id": "news:130485574",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Union Pacific Corporation CEO and CFO to Address Goldman Sachs Industrials and Materials Conference",
+     "url": "https://www.businesswire.com/newsroom/industry/transport/rail"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130883690",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "J.B. Hunt Files Opposition to Proposed Union Pacific-Norfolk Southern Merger",
+     "url": "https://www.trains.com/pro/freight/intermodal/intermodal-giant-j-b-hunt-asks-regulators-to-deny-up-ns-merger/"
+    },
+    {
+     "event_date": "2026-11-24",
+     "id": "news:129882233",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Georgia Ports Authority Endorses Proposed Union Pacific-Norfolk Southern Merger",
+     "url": "https://www.businesswire.com/newsroom/industry/transport/rail"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 3 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "UPS": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 0,
+    "headlines_labelled": 0,
+    "since": "2026-11-21",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 0 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  },
+  "V": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 1,
+    "headlines": 8,
+    "headlines_labelled": 7,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "event_date": "2026-11-26",
+     "id": "news:131277699",
+     "kind": "headline",
+     "status": "FILTERED",
+     "title": "Visa Launches New Version of Experimental AI Agent Wallet",
+     "url": "https://glenbrook.com/payments-news/all-payments-news/"
+    },
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 1,
+     "event_date": "2026-11-26",
+     "id": "news:131300019",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Visa Announces Plans for New 'Visa Flex Card' in Partnership with NBX",
+     "url": "https://news.europawire.eu/visa-and-nbx-plan-single-card-payments-from-traditional-currency-and-stablecoin-balances-across-five-european-markets/eu-press-release/2026/11/26/13/48/03/189766/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-26",
+     "id": "news:131336289",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Visa Releases 2026 Holiday Spending Shift Survey for Canada",
+     "url": "https://www.globenewswire.com/news-release/2026/11/26/3410758/0/fr/cette-ann%C3%A9e-les-canadiens-veulent-en-avoir-pour-leur-argent-aux-f%C3%AAtes-mais-les-exp%C3%A9riences-et-les-%C3%A9v%C3%A9nements-sont-en-haut-de-leur-liste-de-souhaits-une-%C3%A9tude-visa.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:130458514",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Verdera Energy Corp. to Present at Precious Metals & Critical Minerals Virtual Investor Conference",
+     "url": "https://www.globenewswire.com/news-release/2026/11/24/3409897/0/en/precious-metals-critical-minerals-virtual-investor-conference-agenda-announced-for-december-1-3.html"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129549056",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Odola Fintech Platform to Offer Visa Debit Card for Migrant Workers",
+     "url": "https://www.pymnts.com/money-mobility/2026/worldremit-founder-launching-migrant-focused-fintech-odola/"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129549057",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Clapp Finance Launches Crypto Card on Visa Network",
+     "url": "https://www.newswire.ca/news-releases/clapp-finance-launches-crypto-card-with-0-transaction-fees-and-credit-line-spendings-867053021.html"
+    },
+    {
+     "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:129880942",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "Visa Opens New Representative Office in Cameroon",
+     "url": "https://africa.com/apo/visa-strengthens-its-commitment-to-cameroon-with-the-opening-of-a-representative-office-in-douala"
+    },
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-24",
+     "id": "news:130284442",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 2,
+     "title": "iwoca Launches Business Credit Card in Partnership with Visa and Enfuce",
+     "url": "https://newsfilter.io/articles/iwoca-and-visa-launch-credit-card-to-widen-sme-funding-choice-1e102139b16f5b9c972166fc3d7c6ba1"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "OTHER_COMPANY_SPECIFIC",
+    "conflicting": false,
+    "direction": 1,
+    "event_date": "2026-11-26",
+    "rationale": "[news:131300019] The headline states Visa announces plans for a new Visa Flex Card with NBX, which would be a company product/partnership event; however the URL points to a europawire press release about Visa and NBX planning single-card payments across five European markets, which is consistent with Visa's own announcement. Only the headline is available, so this is a product/partnership announcement by Visa, not a financial result, and it is not confirmed by the company in the item itself beyond the headline.",
+    "same_report": false,
+    "source": "WEB",
+    "tier": 2
+   }
+  },
+  "VLO": {
+   "coverage": {
+    "filings": 0,
+    "filtered": 0,
+    "headlines": 1,
+    "headlines_labelled": 1,
+    "since": "2026-11-09",
+    "unresolved": 0
+   },
+   "earnings": [],
+   "items": [
+    {
+     "catalyst_type": "NO_MATERIAL_NEWS",
+     "direction": 0,
+     "event_date": "2026-11-25",
+     "id": "news:131006140",
+     "kind": "headline",
+     "status": "LABELLED",
+     "tier": 3,
+     "title": "Tradr ETFs Announces Launch of Leveraged ETF Tracking Valero Energy",
+     "url": "https://www.prnewswire.com/news-releases/tradr-to-launch-six-new-leveraged-etfs-302949924.html"
+    }
+   ],
+   "label": {
+    "ambiguous": false,
+    "catalyst_type": "NO_MATERIAL_NEWS",
+    "conflicting": false,
+    "direction": 0,
+    "event_date": null,
+    "rationale": "0 filing(s) and 1 headline(s) dated 2026-11-24..2026-11-27, none material",
+    "same_report": false,
+    "source": "NONE",
+    "tier": 3
+   }
+  }
+ },
+ "prompt_version": "r1-p2 (rubric v5)",
+ "rubric": "v5",
+ "schema": "r1-scores-v1",
+ "scorer_version": "r1-scorer-v1.3"
+}

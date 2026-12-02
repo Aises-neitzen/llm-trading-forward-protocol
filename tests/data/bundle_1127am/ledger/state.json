@@ -1,0 +1,259 @@
+{
+ "books": {
+  "real": {
+   "cash": 0.0,
+   "funding_queue": {},
+   "positions": {
+    "ADP": {
+     "cost": 300.7775,
+     "sector": "Industrials",
+     "shares": 2.22027,
+     "type": "Stock"
+    },
+    "AMGN": {
+     "cost": 438.845,
+     "sector": "Health Care",
+     "shares": 1.037187152044,
+     "type": "Stock"
+    },
+    "MA": {
+     "cost": 645.711503371235,
+     "sector": "Financials",
+     "shares": 1.0597511040456868,
+     "type": "Stock"
+    },
+    "MPC": {
+     "cost": 412.8767,
+     "sector": "Energy",
+     "shares": 3.643735,
+     "type": "Stock"
+    },
+    "MU": {
+     "cost": 816.8272,
+     "sector": "Information Technology",
+     "shares": 1.04217,
+     "type": "Stock"
+    },
+    "NVDA": {
+     "cost": 158.74,
+     "sector": "Information Technology",
+     "shares": 1.5682433223812524,
+     "type": "Stock"
+    },
+    "PBR": {
+     "cost": 20.2503,
+     "sector": "Energy",
+     "shares": 88.412498,
+     "type": "Stock"
+    },
+    "RCL": {
+     "cost": 326.875,
+     "sector": "Consumer Discretionary",
+     "shares": 1.054682,
+     "type": "Stock"
+    },
+    "REGN": {
+     "cost": 910.4856,
+     "sector": "Health Care",
+     "shares": 0.8978138671974237,
+     "type": "Stock"
+    },
+    "V": {
+     "cost": 421.87,
+     "sector": "Financials",
+     "shares": 1.567392,
+     "type": "Stock"
+    },
+    "XLE": {
+     "cost": 60.715,
+     "sector": null,
+     "shares": 5.334539250000001,
+     "type": "ETF"
+    },
+    "XLF": {
+     "cost": 57.687,
+     "sector": null,
+     "shares": 14.273427,
+     "type": "ETF"
+    },
+    "XLK": {
+     "cost": 157.68,
+     "sector": null,
+     "shares": 1.9325100130731931,
+     "type": "ETF"
+    },
+    "XLP": {
+     "cost": 87.5,
+     "sector": null,
+     "shares": 3.8534028490762253,
+     "type": "ETF"
+    },
+    "XLV": {
+     "cost": 168.6698,
+     "sector": null,
+     "shares": 2.8868164204129982,
+     "type": "ETF"
+    }
+   },
+   "universe": {}
+  },
+  "shadow": {
+   "cash": 0.0,
+   "funding_queue": {},
+   "positions": {
+    "ACN": {
+     "cost": 258.7551,
+     "sector": "Information Technology",
+     "shares": 2.379655,
+     "type": "Stock"
+    },
+    "AMGN": {
+     "cost": 450.37,
+     "sector": "Health Care",
+     "shares": 1.367205,
+     "type": "Stock"
+    },
+    "IBN": {
+     "cost": 36.11,
+     "sector": "Financials",
+     "shares": 16.296243315801984,
+     "type": "Stock"
+    },
+    "MA": {
+     "cost": 648.75,
+     "sector": "Financials",
+     "shares": 0.94913,
+     "type": "Stock"
+    },
+    "MMM": {
+     "cost": 181.21,
+     "sector": "Industrials",
+     "shares": 3.362232903404668,
+     "type": "Stock"
+    },
+    "MPC": {
+     "cost": 376.1799,
+     "sector": "Energy",
+     "shares": 1.636845,
+     "type": "Stock"
+    },
+    "MU": {
+     "cost": 695.905,
+     "sector": "Information Technology",
+     "shares": 0.884816,
+     "type": "Stock"
+    },
+    "RCL": {
+     "cost": 321.01,
+     "sector": "Consumer Discretionary",
+     "shares": 1.933061,
+     "type": "Stock"
+    },
+    "REGN": {
+     "cost": 896.0,
+     "sector": "Health Care",
+     "shares": 0.687219,
+     "type": "Stock"
+    },
+    "VLO": {
+     "cost": 317.6,
+     "sector": "Energy",
+     "shares": 1.8782616229832443,
+     "type": "Stock"
+    },
+    "XLE": {
+     "cost": 60.715,
+     "sector": null,
+     "shares": 9.040864,
+     "type": "ETF"
+    },
+    "XLF": {
+     "cost": 57.3984,
+     "sector": null,
+     "shares": 11.616424,
+     "type": "ETF"
+    },
+    "XLK": {
+     "cost": 157.68,
+     "sector": null,
+     "shares": 2.9020692518162585,
+     "type": "ETF"
+    },
+    "XLP": {
+     "cost": 87.5316,
+     "sector": null,
+     "shares": 7.038244,
+     "type": "ETF"
+    },
+    "XLV": {
+     "cost": 174.0352,
+     "sector": null,
+     "shares": 3.831418,
+     "type": "ETF"
+    }
+   },
+   "universe": {}
+  }
+ },
+ "costs": {
+  "bps_per_side": 5.0,
+  "real": {
+   "cost": 1.5585822738740478,
+   "passes": 15,
+   "turnover": 3117.164547748095
+  },
+  "shadow": {
+   "cost": 3.302763166908875,
+   "passes": 15,
+   "turnover": 6605.526333817751
+  }
+ },
+ "marks": {
+  "real": 9580.986049306948,
+  "shadow": 9045.106205505623
+ },
+ "pass_id": "2026-11-25-PM",
+ "prev_sha256": "f7710637f9f420b16bed7cf609f1ab0cf881abe7628c019d0737a6f65d1962b2",
+ "regime": {
+  "asof_bar": "2026-11-24",
+  "close": 718.78,
+  "exposure": 0.5,
+  "filtered_cost": 0.0,
+  "filtered_mark": 9580.986049306948,
+  "filtered_start": "2026-11-25-PM",
+  "last_pass": "2026-11-25-PM",
+  "leg": null,
+  "ratio": 0.9805497069864606,
+  "sma200": 733.0378000000003,
+  "state": "RISK-OFF",
+  "status": "OK",
+  "tilt": {
+   "active": false,
+   "earnings_yield": 0.0453453332804909,
+   "note": "T-bills 4.20% vs SPY trailing earnings yield 4.53%",
+   "pe": 22.052986,
+   "tbill": 0.042,
+   "would_exposure": 0.5
+  }
+ },
+ "same_day": {
+  "date": "2026-11-25",
+  "real": {
+   "in": [],
+   "out": []
+  },
+  "shadow": {
+   "in": [
+    "IBN",
+    "VLO"
+   ],
+   "out": [
+    "SU",
+    "V"
+   ]
+  }
+ },
+ "seeded_from": "llm-portfolio-run-2026-11-12-PM-CORRECTED.md (Drive <drive-file-id>)",
+ "sha256": "56dfb95a2a5bf71d35ee40328234b3c3e66a8b11563d460033ad88463aa5f516",
+ "spy": 711.64
+}

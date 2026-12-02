@@ -1,0 +1,2672 @@
+{
+ "base_sha": "56dfb95a2a5bf71d35ee40328234b3c3e66a8b11563d460033ad88463aa5f516",
+ "date": "2026-11-27",
+ "decision_real": {
+  "actions": {
+   "ADP": "RETAINED",
+   "AMGN": "RETAINED",
+   "MA": "RETAINED",
+   "MPC": "RETAINED",
+   "MU": "RETAINED",
+   "NVDA": "RETAINED",
+   "PBR": "RETAINED",
+   "RCL": "RETAINED",
+   "REGN": "RETAINED",
+   "V": "RETAINED"
+  },
+  "challengers": [],
+  "composite": {
+   "ACN": -0.11999999999999997,
+   "ADP": -0.6,
+   "AMGN": 0.504,
+   "CB": -0.07200000000000006,
+   "CNQ": 0.26399999999999996,
+   "DIS": -0.5519999999999999,
+   "EOG": 0.02400000000000002,
+   "EQNR": -0.504,
+   "IBN": 0.168,
+   "LLY": 0.312,
+   "MA": -0.02400000000000002,
+   "MMM": -0.312,
+   "MPC": 0.552,
+   "MRSH": -0.26399999999999996,
+   "MSI": -0.168,
+   "MU": 0.216,
+   "NVDA": -0.36000000000000004,
+   "PSX": 0.11999999999999997,
+   "RCL": 0.36,
+   "REGN": 0.6,
+   "SHEL": 0.072,
+   "SPG": -0.408,
+   "SU": 0.408,
+   "TAK": -0.45599999999999996,
+   "V": -0.21600000000000005,
+   "VLO": 0.45599999999999996
+  },
+  "exits": [],
+  "final": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "RCL",
+   "MU",
+   "MA",
+   "V",
+   "NVDA",
+   "ADP",
+   "PBR"
+  ],
+  "forced": [
+   "PBR"
+  ],
+  "log": [
+   "more than half the pool is NEWS_UNAVAILABLE: zero stock turnover this pass"
+  ],
+  "natural": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "RCL",
+   "MU",
+   "MA",
+   "V",
+   "NVDA",
+   "ADP"
+  ],
+  "news_scaled": {
+   "ACN": 0.0,
+   "ADP": 0.0,
+   "AMGN": 0.0,
+   "CB": 0.0,
+   "CNQ": 0.0,
+   "DIS": 0.0,
+   "EOG": 0.0,
+   "EQNR": 0.0,
+   "IBN": 0.0,
+   "LLY": 0.0,
+   "MA": 0.0,
+   "MMM": 0.0,
+   "MPC": 0.0,
+   "MRSH": 0.0,
+   "MSI": 0.0,
+   "MU": 0.0,
+   "NVDA": 0.0,
+   "PSX": 0.0,
+   "RCL": 0.0,
+   "REGN": 0.0,
+   "SHEL": 0.0,
+   "SPG": 0.0,
+   "SU": 0.0,
+   "TAK": 0.0,
+   "V": 0.0,
+   "VLO": 0.0
+  },
+  "pool": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "VLO",
+   "SU",
+   "RCL",
+   "LLY",
+   "CNQ",
+   "MU",
+   "IBN",
+   "PSX",
+   "SHEL",
+   "EOG",
+   "MA",
+   "CB",
+   "ACN",
+   "MSI",
+   "V",
+   "MRSH",
+   "MMM",
+   "NVDA",
+   "SPG",
+   "TAK",
+   "EQNR",
+   "DIS",
+   "ADP"
+  ],
+  "quant_scaled": {
+   "ACN": -0.19999999999999996,
+   "ADP": -1.0,
+   "AMGN": 0.84,
+   "CB": -0.1200000000000001,
+   "CNQ": 0.43999999999999995,
+   "DIS": -0.9199999999999999,
+   "EOG": 0.040000000000000036,
+   "EQNR": -0.8400000000000001,
+   "IBN": 0.28,
+   "LLY": 0.52,
+   "MA": -0.040000000000000036,
+   "MMM": -0.52,
+   "MPC": 0.92,
+   "MRSH": -0.43999999999999995,
+   "MSI": -0.28,
+   "MU": 0.36,
+   "NVDA": -0.6000000000000001,
+   "PSX": 0.19999999999999996,
+   "RCL": 0.6,
+   "REGN": 1.0,
+   "SHEL": 0.12,
+   "SPG": -0.6799999999999999,
+   "SU": 0.6799999999999999,
+   "TAK": -0.76,
+   "V": -0.3600000000000001,
+   "VLO": 0.76
+  },
+  "tests": [],
+  "tier_units": {
+   "ADP": 0.5,
+   "AMGN": 1.5,
+   "MA": 1.0,
+   "MPC": 1.5,
+   "MU": 1.0,
+   "NVDA": 0.5,
+   "PBR": 0.5,
+   "RCL": 1.0,
+   "REGN": 1.5,
+   "V": 1.0
+  },
+  "turnover_in": [],
+  "turnover_out": []
+ },
+ "decision_shadow": {
+  "actions": {
+   "ACN": "RETAINED",
+   "AMGN": "RETAINED",
+   "IBN": "RETAINED",
+   "MA": "RETAINED",
+   "MMM": "RETAINED",
+   "MPC": "RETAINED",
+   "MU": "RETAINED",
+   "RCL": "RETAINED",
+   "REGN": "RETAINED",
+   "VLO": "RETAINED"
+  },
+  "challengers": [
+   "SU",
+   "LLY",
+   "CNQ",
+   "PSX",
+   "SHEL",
+   "EOG",
+   "CB",
+   "MSI",
+   "V",
+   "MRSH",
+   "NVDA",
+   "SPG",
+   "TAK",
+   "EQNR",
+   "DIS"
+  ],
+  "composite": {
+   "ACN": -0.25,
+   "AMGN": 0.8333333333333334,
+   "CB": -0.16666666666666674,
+   "CNQ": 0.41666666666666663,
+   "DIS": -1.0,
+   "EOG": 0.0,
+   "EQNR": -0.9166666666666667,
+   "IBN": 0.25,
+   "LLY": 0.5,
+   "MA": -0.08333333333333326,
+   "MMM": -0.5833333333333333,
+   "MPC": 0.9166666666666666,
+   "MRSH": -0.5,
+   "MSI": -0.33333333333333326,
+   "MU": 0.33333333333333337,
+   "NVDA": -0.6666666666666667,
+   "PSX": 0.16666666666666663,
+   "RCL": 0.5833333333333333,
+   "REGN": 1.0,
+   "SHEL": 0.08333333333333337,
+   "SPG": -0.75,
+   "SU": 0.6666666666666667,
+   "TAK": -0.8333333333333333,
+   "V": -0.41666666666666674,
+   "VLO": 0.75
+  },
+  "exits": [],
+  "final": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "VLO",
+   "RCL",
+   "MU",
+   "IBN",
+   "MA",
+   "ACN",
+   "MMM"
+  ],
+  "forced": [],
+  "log": [],
+  "natural": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "VLO",
+   "RCL",
+   "MU",
+   "IBN",
+   "MA",
+   "ACN",
+   "MMM"
+  ],
+  "news_scaled": {
+   "ACN": 0.0,
+   "AMGN": 0.0,
+   "CB": 0.0,
+   "CNQ": 0.0,
+   "DIS": 0.0,
+   "EOG": 0.0,
+   "EQNR": 0.0,
+   "IBN": 0.0,
+   "LLY": 0.0,
+   "MA": 0.0,
+   "MMM": 0.0,
+   "MPC": 0.0,
+   "MRSH": 0.0,
+   "MSI": 0.0,
+   "MU": 0.0,
+   "NVDA": 0.0,
+   "PSX": 0.0,
+   "RCL": 0.0,
+   "REGN": 0.0,
+   "SHEL": 0.0,
+   "SPG": 0.0,
+   "SU": 0.0,
+   "TAK": 0.0,
+   "V": 0.0,
+   "VLO": 0.0
+  },
+  "pool": [
+   "REGN",
+   "MPC",
+   "AMGN",
+   "VLO",
+   "SU",
+   "RCL",
+   "LLY",
+   "CNQ",
+   "MU",
+   "IBN",
+   "PSX",
+   "SHEL",
+   "EOG",
+   "MA",
+   "CB",
+   "ACN",
+   "MSI",
+   "V",
+   "MRSH",
+   "MMM",
+   "NVDA",
+   "SPG",
+   "TAK",
+   "EQNR",
+   "DIS"
+  ],
+  "quant_scaled": {
+   "ACN": -0.25,
+   "AMGN": 0.8333333333333334,
+   "CB": -0.16666666666666674,
+   "CNQ": 0.41666666666666663,
+   "DIS": -1.0,
+   "EOG": 0.0,
+   "EQNR": -0.9166666666666667,
+   "IBN": 0.25,
+   "LLY": 0.5,
+   "MA": -0.08333333333333326,
+   "MMM": -0.5833333333333333,
+   "MPC": 0.9166666666666666,
+   "MRSH": -0.5,
+   "MSI": -0.33333333333333326,
+   "MU": 0.33333333333333337,
+   "NVDA": -0.6666666666666667,
+   "PSX": 0.16666666666666663,
+   "RCL": 0.5833333333333333,
+   "REGN": 1.0,
+   "SHEL": 0.08333333333333337,
+   "SPG": -0.75,
+   "SU": 0.6666666666666667,
+   "TAK": -0.8333333333333333,
+   "V": -0.41666666666666674,
+   "VLO": 0.75
+  },
+  "tests": [],
+  "tier_units": {
+   "ACN": 0.5,
+   "AMGN": 1.5,
+   "IBN": 1.0,
+   "MA": 0.5,
+   "MMM": 0.5,
+   "MPC": 1.5,
+   "MU": 1.0,
+   "RCL": 1.0,
+   "REGN": 1.5,
+   "VLO": 1.0
+  },
+  "turnover_in": [],
+  "turnover_out": []
+ },
+ "etf_real": {
+  "actions": {
+   "XLE": "RETAINED",
+   "XLF": "RETAINED",
+   "XLK": "RETAINED",
+   "XLP": "RETAINED",
+   "XLV": "RETAINED"
+  },
+  "final": [
+   "XLV",
+   "XLE",
+   "XLP",
+   "XLF",
+   "XLK"
+  ],
+  "log": [],
+  "tier_units": {
+   "XLE": 1.0,
+   "XLF": 1.0,
+   "XLK": 0.5,
+   "XLP": 1.0,
+   "XLV": 1.5
+  }
+ },
+ "etf_shadow": {
+  "actions": {
+   "XLE": "RETAINED",
+   "XLF": "RETAINED",
+   "XLK": "RETAINED",
+   "XLP": "RETAINED",
+   "XLV": "RETAINED"
+  },
+  "final": [
+   "XLV",
+   "XLE",
+   "XLP",
+   "XLF",
+   "XLK"
+  ],
+  "log": [],
+  "tier_units": {
+   "XLE": 1.0,
+   "XLF": 1.0,
+   "XLK": 0.5,
+   "XLP": 1.0,
+   "XLV": 1.5
+  }
+ },
+ "etf_trend": {
+  "XLB": {
+   "adx": 25.39168789659464,
+   "dist": 0.029920856522070972,
+   "last": 51.92,
+   "spread": 0.015172745386430035,
+   "trend": 0.0
+  },
+  "XLC": {
+   "adx": 20.80180119856661,
+   "dist": -0.031225015533631276,
+   "last": 106.81,
+   "spread": -0.02803620852668362,
+   "trend": -0.8666666666666667
+  },
+  "XLE": {
+   "adx": 31.84166388681148,
+   "dist": 0.04212155690166384,
+   "last": 61.8001,
+   "spread": 0.07353439797115749,
+   "trend": 0.7333333333333334
+  },
+  "XLF": {
+   "adx": 27.93364829215717,
+   "dist": 0.039869276490678396,
+   "last": 57.0507,
+   "spread": 0.028015055513166635,
+   "trend": 0.26666666666666666
+  },
+  "XLI": {
+   "adx": 23.699263988190786,
+   "dist": -0.024043595797562812,
+   "last": 165.33,
+   "spread": -0.00898534063745347,
+   "trend": -0.46666666666666673
+  },
+  "XLK": {
+   "adx": 36.07145196655737,
+   "dist": -0.07083075108780156,
+   "last": 159.4,
+   "spread": 0.02896628022983095,
+   "trend": 0.13333333333333333
+  },
+  "XLP": {
+   "adx": 31.408285591169562,
+   "dist": 0.08145808095426252,
+   "last": 92.0,
+   "spread": 0.03749788139998126,
+   "trend": 0.6666666666666666
+  },
+  "XLRE": {
+   "adx": 22.762756257897003,
+   "dist": 0.022401523760667483,
+   "last": 44.17,
+   "spread": 0.0009727120382384609,
+   "trend": -0.33333333333333326
+  },
+  "XLU": {
+   "adx": 19.659892281022653,
+   "dist": 0.01302397767939262,
+   "last": 43.93,
+   "spread": -0.01190001353225258,
+   "trend": -0.7333333333333334
+  },
+  "XLV": {
+   "adx": 29.743708837022997,
+   "dist": 0.11611746455403868,
+   "last": 184.09,
+   "spread": 0.08306249200416094,
+   "trend": 0.7999999999999999
+  },
+  "XLY": {
+   "adx": 21.91774518651124,
+   "dist": 0.031379977474872,
+   "last": 118.92,
+   "spread": 0.005958938261316758,
+   "trend": -0.20000000000000004
+  }
+ },
+ "frozen": true,
+ "health": {
+  "canary_query": "Wall Street stocks today November 2026",
+  "layer": "DEGRADED",
+  "newest_date": "2026-11-18",
+  "newest_title": "Wall Street wobbles as Nvidia, other AI stocks swing sharply"
+ },
+ "log": [
+  "share class GOOG dropped (kept GOOGL, higher volume)",
+  "141 symbols appeared in more than one scan; first occurrence kept",
+  "REGN: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MPC: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "VLO: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "SU: OTHER_COMPANY_SPECIFIC event_date 2026-11-23 is outside the lookback 2026-11-24..2026-11-27 -> NO_MATERIAL_NEWS",
+  "SU: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "RCL: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "LLY: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "CNQ: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MU: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "IBN: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "PSX: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "SHEL: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "EOG: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MA: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "CB: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "ACN: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MSI: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MRSH: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "MMM: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "NVDA: OTHER_COMPANY_SPECIFIC event_date 2026-11-22 is outside the lookback 2026-11-24..2026-11-27 -> NO_MATERIAL_NEWS",
+  "NVDA: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "SPG: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "TAK: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "DIS: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "ADP: NO_MATERIAL_NEWS while news_layer=DEGRADED -> NEWS_UNAVAILABLE",
+  "more than half the pool is NEWS_UNAVAILABLE: zero stock turnover this pass"
+ ],
+ "n_unavailable": 26,
+ "news": {
+  "ACN": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No filings at all in the 4-day window (most recent Form 4s dated 2026-11-17, before window). WebSearches found only older items (FY26 results Oct 1, dividend raise, Nov 5-14 price levels); nothing dated 2026-11-23 to 2026-11-27.",
+   "source": "NONE"
+  },
+  "ADP": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "Filing index empty. Items found (annual meeting Nov 11, stock snapshot Nov 9, dividend-increase report likely misdated to 2025 per search caveat) are outside or unconfirmed for the 2026-11-23 to 2026-11-27 window; no material news within window.",
+   "source": "NONE"
+  },
+  "AMGN": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "8-K filed 2026-11-24 has_content=false; could not identify its subject via Amgen newsroom search or wire searches dated in the window, and no other in-window catalyst was found.",
+   "source": "PRIMARY"
+  },
+  "CB": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K filed in the 4-day window (2026-11-23 to 2026-11-27); last 8-K was 2026-10-20 (Q3 earnings, outside window). WebSearch for 'Chubb CB November 2026' and site-filtered search found nothing dated in-window; coverage stops at the Oct 21 earnings call and Nov 9 price close.",
+   "source": "NONE"
+  },
+  "CNQ": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K filed 2026-11-23 to 2026-11-27 (most recent 6-K was 2026-11-16); web coverage found only the Nov 5 Q3 earnings and an ongoing Nov buyback programme, nothing dated in the 4-day window.",
+   "source": "WEB"
+  },
+  "DIS": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "HIGH",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "8-K filed 2026-11-23 (Item 5.02), read in full: discloses planned retirement of principal accounting officer Brent Woodford effective Feb 2027 with David Haskett named successor, a routine multi-month administrative transition, not a material catalyst. The fiscal Q4 earnings beat (reported 2026-11-17) is outside the 4-day window.",
+   "source": "PRIMARY"
+  },
+  "EOG": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K in window (most recent Form 4 2026-11-19, 8-K 2026-11-05); all web coverage (dividend raise, JKM gas deal) tied to the Nov 5 earnings release, outside the 4-day window.",
+   "source": "WEB"
+  },
+  "EQNR": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "HIGH",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "Two 6-K filings ('Current report of foreign issuer') filed 2026-11-24 and 2026-11-25, both has_content false. No company release or dated news item in the window names either filing's subject; candidates (ongoing cyber-attack first disclosed 2026-11-17, or the scheduled Q2 dividend payment due 2026-11-25) are unconfirmed, so not guessed.",
+   "source": "PRIMARY"
+  },
+  "IBN": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "Most recent 6-K was 2026-11-20, outside the 2026-11-23 to 2026-11-27 window; no web coverage dated in-window found.",
+   "source": "WEB"
+  },
+  "LLY": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K filed 2026-11-23 to 2026-11-27; Q3 earnings/guidance raise (Oct 29) and analyst price-target increases (Nov 2) all predate the 4-day window.",
+   "source": "WEB"
+  },
+  "MA": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K in window (most recent Form 4 2026-11-03, 8-K 2026-10-29); web mentions of BVNK acquisition and investor conferences are undated/older, none confirmed in the 4-day window.",
+   "source": "WEB"
+  },
+  "MMM": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No filings in the 4-day window (nearest 8-K 2026-11-03, Form 4 2026-11-02, both before window). WebSearches found only the Nov 3 PFAS settlement and Nov 12 Wolfe downgrade, both outside window.",
+   "source": "NONE"
+  },
+  "MPC": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K filed 2026-11-23 to 2026-11-27; the Q3 earnings release and refinery-divestiture news ('Marathon Petroleum Corp. Reports Third-Quarter 2026 Results') are dated Nov 3, outside the 4-day window.",
+   "source": "WEB"
+  },
+  "MRSH": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No filings in the 4-day window (nearest Form 4s dated 2026-11-17, before window). WebSearches found only the Oct 15 Q3 results/buyback update, outside the window.",
+   "source": "NONE"
+  },
+  "MSI": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "Only Form 4 insider filings fell in the 4-day window (2026-11-23); no 8-K/6-K. WebSearches surfaced only the Nov 4 Q3 earnings/guidance-raise and D-Fend acquisition, both outside the window.",
+   "source": "NONE"
+  },
+  "MU": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "DEF 14A/ARS filed 2026-11-24 are routine, no 8-K/6-K in window; web results (Fool 'Is Micron Undervalued?' Nov 18, investor-event notice Nov 12) predate the 4-day window.",
+   "source": "WEB"
+  },
+  "NVDA": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "8-K filed 2026-11-23 (Item 5.02), read directly: 'On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA's President, Chief Executive Officer and member of the Board of Directors, effective immediately'; Kress remains CFO. This reverses his abrupt Nov 11-12 departure; market impact of the reinstatement itself is ambiguous given the unexplained whiplash in leadership.",
+   "source": "PRIMARY"
+  },
+  "PSX": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K filed in window (most recent 8-K/10-Q was 2026-10-28); web results only cover price moves through Nov 18, no identified catalyst in the 4-day window.",
+   "source": "WEB"
+  },
+  "RCL": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K filed 2026-11-23 to 2026-11-27; the Q3 earnings beat/guidance raise (Oct 27) and the Sandals Resorts stake announcement both predate the 4-day window.",
+   "source": "WEB"
+  },
+  "REGN": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K filed 2026-11-23 to 2026-11-27 per SEC index; WebSearch found only 'Libtayo approved in EU for extended dosing' (Nov 17) and 'Livsayis (cemdisiran) approved by FDA' (Nov 18), both outside the 4-day window.",
+   "source": "WEB"
+  },
+  "SHEL": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K in window (most recent 6-K 2026-11-16); web search found only routine 'Transaction in Own Shares' buyback notices through Nov 18, none dated in the 4-day window.",
+   "source": "WEB"
+  },
+  "SPG": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K/6-K filed 2026-11-23 to 2026-11-27 (filing index empty) and no dated news item found in that window via WebSearch; most recent coverage (Q3 earnings miss, reported 2026-11-05) falls outside the 4-day window.",
+   "source": "NONE"
+  },
+  "SU": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "6-K filed 2026-11-23 (has_content=false); SEC.gov filing text identifies Exhibit 99.1 as a company news release dated Nov 23, 2026 announcing a new Chief Financial Officer appointment \u2014 a routine management-transition disclosure.",
+   "source": "PRIMARY"
+  },
+  "TAK": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "Filing index empty. Headlines found ('SAKIGAKE designation' Nov 16, 'ORZEYFUL U.S. launch' Nov 12, Zuellig Pharma partnership Nov 16, Jefferies conference summary Nov 17) are all dated outside the 2026-11-23 to 2026-11-27 window; none within window.",
+   "source": "NONE"
+  },
+  "V": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "An 8-K ('Current report') was filed 2026-11-23, within the 4-day window, but has_content is false and no company press release or dated WebSearch item (general or site-filtered) identifies its subject as of 2026-11-27.",
+   "source": "PRIMARY"
+  },
+  "VLO": {
+   "catalyst_type": "NEWS_UNAVAILABLE",
+   "confidence": "LOW",
+   "conflicting": false,
+   "direction": 0,
+   "news_scaled": 0.0,
+   "reason": "No 8-K filed 2026-11-23 to 2026-11-27; Trefis' 'What Sent Valero Energy Stock Lower?' (Nov 18/19) explicitly states there was no announcement, earnings report or filing tied to that move, and it is outside the window regardless.",
+   "source": "WEB"
+  }
+ },
+ "news_layer": "DEGRADED",
+ "now": "2026-11-27T12:03:20Z",
+ "plan_real": {
+  "actions": {
+   "ADP": "RETAINED",
+   "AMGN": "RETAINED",
+   "MA": "RETAINED",
+   "MPC": "RETAINED",
+   "MU": "RETAINED",
+   "NVDA": "RETAINED",
+   "PBR": "RETAINED",
+   "RCL": "RETAINED",
+   "REGN": "RETAINED",
+   "V": "RETAINED",
+   "XLE": "RETAINED",
+   "XLF": "RETAINED",
+   "XLK": "RETAINED",
+   "XLP": "RETAINED",
+   "XLV": "RETAINED"
+  },
+  "composite": {
+   "ACN": -0.11999999999999997,
+   "ADP": -0.6,
+   "AMGN": 0.504,
+   "CB": -0.07200000000000006,
+   "CNQ": 0.26399999999999996,
+   "DIS": -0.5519999999999999,
+   "EOG": 0.02400000000000002,
+   "EQNR": -0.504,
+   "IBN": 0.168,
+   "LLY": 0.312,
+   "MA": -0.02400000000000002,
+   "MMM": -0.312,
+   "MPC": 0.552,
+   "MRSH": -0.26399999999999996,
+   "MSI": -0.168,
+   "MU": 0.216,
+   "NVDA": -0.36000000000000004,
+   "PSX": 0.11999999999999997,
+   "RCL": 0.36,
+   "REGN": 0.6,
+   "SHEL": 0.072,
+   "SPG": -0.408,
+   "SU": 0.408,
+   "TAK": -0.45599999999999996,
+   "V": -0.21600000000000005,
+   "VLO": 0.45599999999999996
+  },
+  "score": {
+   "ACN": -0.11999999999999997,
+   "ADP": -0.6,
+   "AMGN": 0.504,
+   "CB": -0.07200000000000006,
+   "CNQ": 0.26399999999999996,
+   "DIS": -0.5519999999999999,
+   "EOG": 0.02400000000000002,
+   "EQNR": -0.504,
+   "IBN": 0.168,
+   "LLY": 0.312,
+   "MA": -0.02400000000000002,
+   "MMM": -0.312,
+   "MPC": 0.552,
+   "MRSH": -0.26399999999999996,
+   "MSI": -0.168,
+   "MU": 0.216,
+   "NVDA": -0.36000000000000004,
+   "PSX": 0.11999999999999997,
+   "RCL": 0.36,
+   "REGN": 0.6,
+   "SHEL": 0.072,
+   "SPG": -0.408,
+   "SU": 0.408,
+   "TAK": -0.45599999999999996,
+   "V": -0.21600000000000005,
+   "VLO": 0.45599999999999996
+  },
+  "sectors": {
+   "ADP": "Industrials",
+   "AMGN": "Health Care",
+   "MA": "Financials",
+   "MPC": "Energy",
+   "MU": "Information Technology",
+   "NVDA": "Information Technology",
+   "PBR": "Energy",
+   "RCL": "Consumer Discretionary",
+   "REGN": "Health Care",
+   "V": "Financials",
+   "XLE": null,
+   "XLF": null,
+   "XLK": null,
+   "XLP": null,
+   "XLV": null
+  },
+  "tier_units": {
+   "ADP": 0.5,
+   "AMGN": 1.5,
+   "MA": 1.0,
+   "MPC": 1.5,
+   "MU": 1.0,
+   "NVDA": 0.5,
+   "PBR": 0.5,
+   "RCL": 1.0,
+   "REGN": 1.5,
+   "V": 1.0,
+   "XLE": 1.0,
+   "XLF": 1.0,
+   "XLK": 0.5,
+   "XLP": 1.0,
+   "XLV": 1.5
+  },
+  "trend": {
+   "XLB": 0.0,
+   "XLC": -0.8666666666666667,
+   "XLE": 0.7333333333333334,
+   "XLF": 0.26666666666666666,
+   "XLI": -0.46666666666666673,
+   "XLK": 0.13333333333333333,
+   "XLP": 0.6666666666666666,
+   "XLRE": -0.33333333333333326,
+   "XLU": -0.7333333333333334,
+   "XLV": 0.7999999999999999,
+   "XLY": -0.20000000000000004
+  },
+  "types": {
+   "ADP": "Stock",
+   "AMGN": "Stock",
+   "MA": "Stock",
+   "MPC": "Stock",
+   "MU": "Stock",
+   "NVDA": "Stock",
+   "PBR": "Stock",
+   "RCL": "Stock",
+   "REGN": "Stock",
+   "V": "Stock",
+   "XLE": "ETF",
+   "XLF": "ETF",
+   "XLK": "ETF",
+   "XLP": "ETF",
+   "XLV": "ETF"
+  }
+ },
+ "plan_shadow": {
+  "actions": {
+   "ACN": "RETAINED",
+   "AMGN": "RETAINED",
+   "IBN": "RETAINED",
+   "MA": "RETAINED",
+   "MMM": "RETAINED",
+   "MPC": "RETAINED",
+   "MU": "RETAINED",
+   "RCL": "RETAINED",
+   "REGN": "RETAINED",
+   "VLO": "RETAINED",
+   "XLE": "RETAINED",
+   "XLF": "RETAINED",
+   "XLK": "RETAINED",
+   "XLP": "RETAINED",
+   "XLV": "RETAINED"
+  },
+  "composite": {},
+  "score": {
+   "ACN": -0.25,
+   "AMGN": 0.8333333333333334,
+   "CB": -0.16666666666666674,
+   "CNQ": 0.41666666666666663,
+   "DIS": -1.0,
+   "EOG": 0.0,
+   "EQNR": -0.9166666666666667,
+   "IBN": 0.25,
+   "LLY": 0.5,
+   "MA": -0.08333333333333326,
+   "MMM": -0.5833333333333333,
+   "MPC": 0.9166666666666666,
+   "MRSH": -0.5,
+   "MSI": -0.33333333333333326,
+   "MU": 0.33333333333333337,
+   "NVDA": -0.6666666666666667,
+   "PSX": 0.16666666666666663,
+   "RCL": 0.5833333333333333,
+   "REGN": 1.0,
+   "SHEL": 0.08333333333333337,
+   "SPG": -0.75,
+   "SU": 0.6666666666666667,
+   "TAK": -0.8333333333333333,
+   "V": -0.41666666666666674,
+   "VLO": 0.75
+  },
+  "sectors": {
+   "ACN": "Information Technology",
+   "AMGN": "Health Care",
+   "IBN": "Financials",
+   "MA": "Financials",
+   "MMM": "Industrials",
+   "MPC": "Energy",
+   "MU": "Information Technology",
+   "RCL": "Consumer Discretionary",
+   "REGN": "Health Care",
+   "VLO": "Energy",
+   "XLE": null,
+   "XLF": null,
+   "XLK": null,
+   "XLP": null,
+   "XLV": null
+  },
+  "tier_units": {
+   "ACN": 0.5,
+   "AMGN": 1.5,
+   "IBN": 1.0,
+   "MA": 0.5,
+   "MMM": 0.5,
+   "MPC": 1.5,
+   "MU": 1.0,
+   "RCL": 1.0,
+   "REGN": 1.5,
+   "VLO": 1.0,
+   "XLE": 1.0,
+   "XLF": 1.0,
+   "XLK": 0.5,
+   "XLP": 1.0,
+   "XLV": 1.5
+  },
+  "trend": {
+   "XLB": 0.0,
+   "XLC": -0.8666666666666667,
+   "XLE": 0.7333333333333334,
+   "XLF": 0.26666666666666666,
+   "XLI": -0.46666666666666673,
+   "XLK": 0.13333333333333333,
+   "XLP": 0.6666666666666666,
+   "XLRE": -0.33333333333333326,
+   "XLU": -0.7333333333333334,
+   "XLV": 0.7999999999999999,
+   "XLY": -0.20000000000000004
+  },
+  "types": {
+   "ACN": "Stock",
+   "AMGN": "Stock",
+   "IBN": "Stock",
+   "MA": "Stock",
+   "MMM": "Stock",
+   "MPC": "Stock",
+   "MU": "Stock",
+   "RCL": "Stock",
+   "REGN": "Stock",
+   "VLO": "Stock",
+   "XLE": "ETF",
+   "XLF": "ETF",
+   "XLK": "ETF",
+   "XLP": "ETF",
+   "XLV": "ETF"
+  }
+ },
+ "pool": [
+  "REGN",
+  "MPC",
+  "AMGN",
+  "VLO",
+  "SU",
+  "RCL",
+  "LLY",
+  "CNQ",
+  "MU",
+  "IBN",
+  "PSX",
+  "SHEL",
+  "EOG",
+  "MA",
+  "CB",
+  "ACN",
+  "MSI",
+  "V",
+  "MRSH",
+  "MMM",
+  "NVDA",
+  "SPG",
+  "TAK",
+  "EQNR",
+  "DIS",
+  "ADP"
+ ],
+ "quant": {
+  "AAPL": {
+   "fpe": 37.4532,
+   "last": 358.91,
+   "quality": 0.6907216494845361,
+   "quant": 0.026632302405498298,
+   "trend": 0.20274914089347082,
+   "value": -0.9896907216494846
+  },
+  "ABNB": {
+   "fpe": 27.1739,
+   "last": 174.1,
+   "quality": 0.29381443298969073,
+   "quant": -0.005154639175257741,
+   "trend": 0.2061855670103093,
+   "value": -0.7268041237113403
+  },
+  "ABT": {
+   "fpe": 18.2482,
+   "last": 107.93,
+   "quality": -0.7371134020618557,
+   "quant": -0.21735395189003437,
+   "trend": -0.03780068728522338,
+   "value": -0.05670103092783507
+  },
+  "ACN": {
+   "fpe": 16.2075,
+   "last": 243.4,
+   "quality": -0.12371134020618552,
+   "quant": 0.3565292096219932,
+   "trend": 0.7182130584192441,
+   "value": 0.11340206185567014
+  },
+  "ADBE": {
+   "fpe": 8.4104,
+   "last": 235.75,
+   "quality": 0.5876288659793815,
+   "quant": 0.10223367697594501,
+   "trend": -0.5223367697594502,
+   "value": 0.865979381443299
+  },
+  "ADI": {
+   "fpe": 19.802,
+   "last": 341.8,
+   "quality": 0.17525773195876287,
+   "quant": -0.19759450171821302,
+   "trend": -0.3745704467353952,
+   "value": -0.21649484536082464
+  },
+  "ADP": {
+   "fpe": 25.641,
+   "last": 316.4,
+   "quality": 0.4381443298969072,
+   "quant": 0.24613402061855666,
+   "trend": 0.6082474226804123,
+   "value": -0.6701030927835052
+  },
+  "AEM": {
+   "fpe": 14.3678,
+   "last": 169.95,
+   "quality": 0.4896907216494846,
+   "quant": -0.0012886597938144284,
+   "trend": -0.3917525773195876,
+   "value": 0.28865979381443296
+  },
+  "AJG": {
+   "fpe": 19.8807,
+   "last": 291.59,
+   "quality": -0.7164948453608248,
+   "quant": 0.14776632302405493,
+   "trend": 0.7697594501718212,
+   "value": -0.231958762886598
+  },
+  "AMAT": {
+   "fpe": 16.3934,
+   "last": 326.01,
+   "quality": 0.5876288659793815,
+   "quant": -0.04381443298969073,
+   "trend": -0.4329896907216495,
+   "value": 0.1030927835051546
+  },
+  "AMD": {
+   "fpe": 23.5849,
+   "last": 423.74,
+   "quality": -0.41237113402061853,
+   "quant": -0.3041237113402062,
+   "trend": -0.1443298969072165,
+   "value": -0.5154639175257731
+  },
+  "AMGN": {
+   "fpe": 18.7617,
+   "last": 470.5,
+   "quality": 0.5463917525773196,
+   "quant": 0.44845360824742264,
+   "trend": 0.6804123711340205,
+   "value": -0.11340206185567014
+  },
+  "AMT": {
+   "fpe": 26.455,
+   "last": 185.28,
+   "quality": 0.7371134020618557,
+   "quant": -0.012886597938144312,
+   "trend": -0.051546391752577324,
+   "value": -0.6855670103092784
+  },
+  "AMX": {
+   "fpe": 9.9108,
+   "last": 24.9,
+   "quality": -0.3608247422680413,
+   "quant": 0.12886597938144329,
+   "trend": 0.08247422680412371,
+   "value": 0.711340206185567
+  },
+  "AMZN": {
+   "fpe": 22.7273,
+   "last": 250.01,
+   "quality": -0.16494845360824745,
+   "quant": -0.30369415807560135,
+   "trend": -0.3058419243986254,
+   "value": -0.4381443298969072
+  },
+  "ANET": {
+   "fpe": 27.933,
+   "last": 171.23,
+   "quality": 0.6237113402061856,
+   "quant": -0.16022336769759454,
+   "trend": -0.23024054982817874,
+   "value": -0.8041237113402062
+  },
+  "AON": {
+   "fpe": 17.3913,
+   "last": 347.49,
+   "quality": 0.288659793814433,
+   "quant": 0.2646048109965636,
+   "trend": 0.36426116838487976,
+   "value": 0.04123711340206182
+  },
+  "APH": {
+   "fpe": 19.7239,
+   "last": 75.51,
+   "quality": 0.23195876288659795,
+   "quant": -0.17053264604810997,
+   "trend": -0.35395189003436434,
+   "value": -0.2061855670103092
+  },
+  "APO": {
+   "fpe": 11.3766,
+   "last": 122.2,
+   "quality": -0.9845360824742269,
+   "quant": -0.2856529209621993,
+   "trend": -0.37800687285223367,
+   "value": 0.5979381443298969
+  },
+  "APP": {
+   "fpe": 18.0505,
+   "last": 391.0,
+   "quality": 0.9793814432989691,
+   "quant": 0.2650343642611684,
+   "trend": 0.05841924398625431,
+   "value": -0.03608247422680422
+  },
+  "ASML": {
+   "fpe": 20.2429,
+   "last": 1329.51,
+   "quality": 0.7783505154639175,
+   "quant": -0.04252577319587625,
+   "trend": -0.34020618556701027,
+   "value": -0.268041237113402
+  },
+  "AVGO": {
+   "fpe": 16.0,
+   "last": 310.83,
+   "quality": 0.7525773195876289,
+   "quant": -0.11597938144329889,
+   "trend": -0.6804123711340205,
+   "value": 0.14432989690721654
+  },
+  "AXP": {
+   "fpe": 15.5039,
+   "last": 315.26,
+   "quality": 0.10309278350515466,
+   "quant": -0.12757731958762886,
+   "trend": -0.40206185567010305,
+   "value": 0.19072164948453607
+  },
+  "BABA": {
+   "fpe": 13.5135,
+   "last": 89.62,
+   "quality": -0.6082474226804123,
+   "quant": -0.3393470790378006,
+   "trend": -0.5601374570446734,
+   "value": 0.3711340206185567
+  },
+  "BAC": {
+   "fpe": 9.3721,
+   "last": 49.1532,
+   "quality": -0.13917525773195882,
+   "quant": -0.040807560137457066,
+   "trend": -0.38831615120274915,
+   "value": 0.7525773195876289
+  },
+  "BAM": {
+   "fpe": 24.3902,
+   "last": 52.28,
+   "quality": 0.8247422680412371,
+   "quant": 0.17096219931271478,
+   "trend": 0.22336769759450167,
+   "value": -0.5876288659793814
+  },
+  "BHP": {
+   "fpe": 14.0449,
+   "last": 72.81,
+   "quality": 0.020618556701030966,
+   "quant": -0.14089347079037798,
+   "trend": -0.4570446735395189,
+   "value": 0.3298969072164949
+  },
+  "BLK": {
+   "fpe": 17.5131,
+   "last": 1160.11,
+   "quality": -0.20103092783505155,
+   "quant": 0.07302405498281786,
+   "trend": 0.23367697594501716,
+   "value": 0.02577319587628868
+  },
+  "BMO": {
+   "fpe": 14.1443,
+   "last": 160.12,
+   "quality": -0.22680412371134023,
+   "quant": -0.03178694158075598,
+   "trend": -0.09965635738831609,
+   "value": 0.2989690721649485
+  },
+  "BMY": {
+   "fpe": 9.2678,
+   "last": 61.97,
+   "quality": 0.38144329896907214,
+   "quant": 0.15463917525773196,
+   "trend": -0.26804123711340205,
+   "value": 0.7731958762886598
+  },
+  "BN": {
+   "fpe": 11.5075,
+   "last": 41.0,
+   "quality": -0.9226804123711341,
+   "quant": -0.18685567010309279,
+   "trend": -0.2061855670103093,
+   "value": 0.5876288659793815
+  },
+  "BNS": {
+   "fpe": 12.7389,
+   "last": 85.0,
+   "quality": -0.11340206185567009,
+   "quant": 0.14003436426116844,
+   "trend": 0.12027491408934714,
+   "value": 0.4329896907216495
+  },
+  "BNY": {
+   "fpe": 14.1044,
+   "last": 147.16,
+   "quality": 0.15463917525773196,
+   "quant": 0.019759450171821305,
+   "trend": -0.19243986254295534,
+   "value": 0.30927835051546393
+  },
+  "BP": {
+   "fpe": 6.6313,
+   "last": 43.67,
+   "quality": -0.5927835051546392,
+   "quant": 0.24012027491408935,
+   "trend": 0.302405498281787,
+   "value": 0.9484536082474226
+  },
+  "BRK.B": {
+   "fpe": 28.2486,
+   "last": 579.8,
+   "quality": -0.41237113402061865,
+   "quant": 0.0914948453608248,
+   "trend": 0.8041237113402063,
+   "value": -0.8298969072164948
+  },
+  "BTI": {
+   "fpe": 11.919,
+   "last": 59.48,
+   "quality": 0.08247422680412375,
+   "quant": 0.14432989690721648,
+   "trend": -0.020618556701030966,
+   "value": 0.5360824742268041
+  },
+  "BX": {
+   "fpe": 16.0772,
+   "last": 121.0,
+   "quality": 0.4175257731958763,
+   "quant": -0.060567010309278316,
+   "trend": -0.39175257731958757,
+   "value": 0.12371134020618557
+  },
+  "C": {
+   "fpe": 8.5763,
+   "last": 115.2,
+   "quality": -0.35051546391752575,
+   "quant": -0.07731958762886601,
+   "trend": -0.40206185567010316,
+   "value": 0.845360824742268
+  },
+  "CAT": {
+   "fpe": 17.0068,
+   "last": 559.0,
+   "quality": 0.23711340206185572,
+   "quant": -0.08075601374570449,
+   "trend": -0.31615120274914094,
+   "value": 0.07216494845360821
+  },
+  "CB": {
+   "fpe": 13.1752,
+   "last": 381.0,
+   "quality": -0.19072164948453607,
+   "quant": 0.3638316151202749,
+   "trend": 0.6219931271477663,
+   "value": 0.4020618556701031
+  },
+  "CDNS": {
+   "fpe": 30.03,
+   "last": 304.0,
+   "quality": 0.11340206185567009,
+   "quant": -0.4381443298969072,
+   "trend": -0.5051546391752577,
+   "value": -0.8556701030927836
+  },
+  "CEG": {
+   "fpe": 17.301,
+   "last": 241.57,
+   "quality": -0.24226804123711332,
+   "quant": -0.38273195876288657,
+   "trend": -0.6701030927835051,
+   "value": 0.05154639175257736
+  },
+  "CI": {
+   "fpe": 8.2169,
+   "last": 271.61,
+   "quality": -0.711340206185567,
+   "quant": -0.036082474226804134,
+   "trend": -0.154639175257732,
+   "value": 0.8762886597938144
+  },
+  "CL": {
+   "fpe": 24.2718,
+   "last": 99.21,
+   "quality": 0.31958762886597936,
+   "quant": 0.18857388316151202,
+   "trend": 0.49828178694158076,
+   "value": -0.5618556701030928
+  },
+  "CM": {
+   "fpe": 13.21,
+   "last": 104.58,
+   "quality": 0.231958762886598,
+   "quant": 0.10652920962199311,
+   "trend": -0.0962199312714777,
+   "value": 0.38659793814432986
+  },
+  "CMCSA": {
+   "fpe": 6.9638,
+   "last": 25.75,
+   "quality": -0.6649484536082475,
+   "quant": 0.13187285223367695,
+   "trend": 0.12714776632302408,
+   "value": 0.9381443298969072
+  },
+  "CME": {
+   "fpe": 24.0964,
+   "last": 311.71,
+   "quality": -0.654639175257732,
+   "quant": -0.043384879725085895,
+   "trend": 0.5085910652920963,
+   "value": -0.5360824742268042
+  },
+  "CNI": {
+   "fpe": 20.3666,
+   "last": 128.0,
+   "quality": 0.21649484536082475,
+   "quant": 0.04123711340206185,
+   "trend": 0.12371134020618557,
+   "value": -0.2989690721649485
+  },
+  "CNQ": {
+   "fpe": 9.2336,
+   "last": 46.5,
+   "quality": 0.19072164948453607,
+   "quant": 0.3861683848797251,
+   "trend": 0.28522336769759454,
+   "value": 0.7835051546391752
+  },
+  "COF": {
+   "fpe": 7.764,
+   "last": 185.0,
+   "quality": -0.4072164948453608,
+   "quant": 0.09493127147766325,
+   "trend": -0.0549828178694158,
+   "value": 0.8969072164948454
+  },
+  "COP": {
+   "fpe": 11.7647,
+   "last": 136.83,
+   "quality": -0.17010309278350522,
+   "quant": 0.259020618556701,
+   "trend": 0.31958762886597936,
+   "value": 0.5670103092783505
+  },
+  "CP": {
+   "fpe": 22.5734,
+   "last": 93.19,
+   "quality": -0.29381443298969073,
+   "quant": -0.16365979381443296,
+   "trend": 0.020618556701030966,
+   "value": -0.402061855670103
+  },
+  "CRM": {
+   "fpe": 12.6422,
+   "last": 199.5,
+   "quality": -0.11855670103092775,
+   "quant": 0.19201030927835055,
+   "trend": 0.21649484536082475,
+   "value": 0.45360824742268047
+  },
+  "CSCO": {
+   "fpe": 17.1233,
+   "last": 96.2099,
+   "quality": 0.17525773195876287,
+   "quant": -0.12800687285223367,
+   "trend": -0.3745704467353952,
+   "value": 0.061855670103092786
+  },
+  "CSX": {
+   "fpe": 21.978,
+   "last": 51.56,
+   "quality": 0.23711340206185572,
+   "quant": 0.051546391752577345,
+   "trend": 0.16494845360824748,
+   "value": -0.3608247422680413
+  },
+  "CVNA": {
+   "fpe": 31.9489,
+   "last": 68.81,
+   "quality": -0.09793814432989689,
+   "quant": -0.2951030927835051,
+   "trend": -0.1030927835051546,
+   "value": -0.8762886597938144
+  },
+  "CVS": {
+   "fpe": 9.3197,
+   "last": 81.92,
+   "quality": -0.6855670103092784,
+   "quant": -0.16623711340206188,
+   "trend": -0.3711340206185567,
+   "value": 0.7628865979381443
+  },
+  "CVX": {
+   "fpe": 13.21,
+   "last": 214.7,
+   "quality": -0.44329896907216493,
+   "quant": 0.17482817869415807,
+   "trend": 0.3780068728522337,
+   "value": 0.38659793814432986
+  },
+  "DASH": {
+   "fpe": 34.2466,
+   "last": 169.31,
+   "quality": -0.7989690721649485,
+   "quant": -0.5721649484536082,
+   "trend": -0.2680412371134021,
+   "value": -0.9536082474226804
+  },
+  "DE": {
+   "fpe": 27.4725,
+   "last": 649.28,
+   "quality": -0.365979381443299,
+   "quant": -0.23195876288659795,
+   "trend": 0.09278350515463918,
+   "value": -0.7474226804123711
+  },
+  "DHR": {
+   "fpe": 24.2718,
+   "last": 229.11,
+   "quality": -0.4742268041237113,
+   "quant": -0.11469072164948449,
+   "trend": 0.2886597938144331,
+   "value": -0.5618556701030928
+  },
+  "DIS": {
+   "fpe": 16.5017,
+   "last": 125.96,
+   "quality": -0.6804123711340206,
+   "quant": 0.2792096219931271,
+   "trend": 0.852233676975945,
+   "value": 0.09278350515463918
+  },
+  "DUK": {
+   "fpe": 18.4162,
+   "last": 131.0479,
+   "quality": -0.5309278350515464,
+   "quant": 0.08462199312714783,
+   "trend": 0.4810996563573884,
+   "value": -0.09278350515463907
+  },
+  "ECL": {
+   "fpe": 32.6797,
+   "last": 309.1,
+   "quality": -0.1701030927835051,
+   "quant": 0.055412371134020616,
+   "trend": 0.6494845360824743,
+   "value": -0.9072164948453609
+  },
+  "ELV": {
+   "fpe": 12.9702,
+   "last": 389.65,
+   "quality": -0.8247422680412371,
+   "quant": -0.06013745704467349,
+   "trend": 0.08591065292096227,
+   "value": 0.41237113402061853
+  },
+  "EMR": {
+   "fpe": 21.692,
+   "last": 159.73,
+   "quality": -0.3556701030927836,
+   "quant": -0.16881443298969073,
+   "trend": 0.010309278350515464,
+   "value": -0.3402061855670102
+  },
+  "ENB": {
+   "fpe": 21.4133,
+   "last": 47.19,
+   "quality": -0.7628865979381443,
+   "quant": -0.4656357388316151,
+   "trend": -0.3848797250859106,
+   "value": -0.3298969072164948
+  },
+  "EOG": {
+   "fpe": 8.4818,
+   "last": 150.72,
+   "quality": 0.3505154639175258,
+   "quant": 0.3719931271477664,
+   "trend": 0.14089347079037803,
+   "value": 0.8556701030927836
+  },
+  "EPD": {
+   "fpe": 11.2994,
+   "last": 36.25,
+   "quality": -0.26804123711340205,
+   "quant": -0.15034364261168387,
+   "trend": -0.4707903780068729,
+   "value": 0.6082474226804124
+  },
+  "EQNR": {
+   "fpe": 7.8864,
+   "last": 39.35,
+   "quality": -0.20103092783505155,
+   "quant": 0.2916666666666667,
+   "trend": 0.24054982817869416,
+   "value": 0.8865979381443299
+  },
+  "ETN": {
+   "fpe": 19.3424,
+   "last": 328.0,
+   "quality": -0.2319587628865979,
+   "quant": -0.29768041237113396,
+   "trend": -0.38144329896907214,
+   "value": -0.19587628865979378
+  },
+  "FDX": {
+   "fpe": 14.7275,
+   "last": 311.31,
+   "quality": -0.6185567010309279,
+   "quant": -0.05670103092783506,
+   "trend": 0.06185567010309275,
+   "value": 0.2680412371134021
+  },
+  "FTNT": {
+   "fpe": 33.67,
+   "last": 137.75,
+   "quality": 0.7628865979381443,
+   "quant": 0.015463917525773169,
+   "trend": 0.1134020618556701,
+   "value": -0.9278350515463918
+  },
+  "GD": {
+   "fpe": 18.9394,
+   "last": 360.66,
+   "quality": -0.4639175257731959,
+   "quant": -0.19329896907216493,
+   "trend": -0.08247422680412371,
+   "value": -0.14432989690721643
+  },
+  "GE": {
+   "fpe": 34.1297,
+   "last": 321.44,
+   "quality": 0.27835051546391754,
+   "quant": -0.34536082474226804,
+   "trend": -0.36082474226804123,
+   "value": -0.9381443298969072
+  },
+  "GEV": {
+   "fpe": 27.6243,
+   "last": 740.1323,
+   "quality": 0.4123711340206186,
+   "quant": -0.30326460481099654,
+   "trend": -0.4261168384879725,
+   "value": -0.7731958762886597
+  },
+  "GILD": {
+   "fpe": 17.5131,
+   "last": 176.48,
+   "quality": -0.654639175257732,
+   "quant": 0.2534364261168386,
+   "trend": 0.8213058419243987,
+   "value": 0.02577319587628868
+  },
+  "GLW": {
+   "fpe": 22.4719,
+   "last": 105.073,
+   "quality": -0.38659793814432986,
+   "quant": -0.4201030927835051,
+   "trend": -0.4536082474226804,
+   "value": -0.38659793814432986
+  },
+  "GM": {
+   "fpe": 5.571,
+   "last": 85.1,
+   "quality": -0.9329896907216495,
+   "quant": -0.009020618556701054,
+   "trend": -0.041237113402061855,
+   "value": 0.979381443298969
+  },
+  "GOOGL": {
+   "fpe": 18.3824,
+   "last": 278.49,
+   "quality": 0.5051546391752577,
+   "quant": -0.19501718213058417,
+   "trend": -0.6013745704467354,
+   "value": -0.08247422680412364
+  },
+  "GS": {
+   "fpe": 10.7643,
+   "last": 816.5967,
+   "quality": 0.3350515463917526,
+   "quant": -0.04853951890034361,
+   "trend": -0.5841924398625429,
+   "value": 0.6391752577319587
+  },
+  "GSK": {
+   "fpe": 10.2669,
+   "last": 50.7046,
+   "quality": -0.06701030927835055,
+   "quant": -0.08977663230240553,
+   "trend": -0.4810996563573884,
+   "value": 0.6701030927835052
+  },
+  "HD": {
+   "fpe": 23.2558,
+   "last": 362.2782,
+   "quality": 0.08762886597938147,
+   "quant": 0.16237113402061856,
+   "trend": 0.5257731958762887,
+   "value": -0.4896907216494846
+  },
+  "HON": {
+   "fpe": 22.8833,
+   "last": 226.46,
+   "quality": 0.07216494845360832,
+   "quant": -0.3079896907216495,
+   "trend": -0.4226804123711341,
+   "value": -0.45876288659793807
+  },
+  "HSBC": {
+   "fpe": 8.7489,
+   "last": 83.35,
+   "quality": 0.14432989690721654,
+   "quant": 0.07817869415807563,
+   "trend": -0.3333333333333333,
+   "value": 0.8350515463917526
+  },
+  "HWM": {
+   "fpe": 32.3625,
+   "last": 215.28,
+   "quality": 0.29381443298969073,
+   "quant": -0.513745704467354,
+   "trend": -0.7285223367697595,
+   "value": -0.8917525773195876
+  },
+  "IBM": {
+   "fpe": 18.2482,
+   "last": 246.32,
+   "quality": 0.12886597938144329,
+   "quant": -0.06099656357388321,
+   "trend": -0.15807560137457052,
+   "value": -0.05670103092783507
+  },
+  "IBN": {
+   "fpe": 20.284,
+   "last": 35.49,
+   "quality": 0.005154639175257714,
+   "quant": 0.38230240549828176,
+   "trend": 0.9037800687285223,
+   "value": -0.28350515463917536
+  },
+  "ICE": {
+   "fpe": 20.284,
+   "last": 178.88,
+   "quality": 0.08762886597938147,
+   "quant": 0.18814432989690724,
+   "trend": 0.47422680412371143,
+   "value": -0.28350515463917536
+  },
+  "ING": {
+   "fpe": 9.434,
+   "last": 29.95,
+   "quality": 0.010309278350515427,
+   "quant": 0.08505154639175257,
+   "trend": -0.2061855670103093,
+   "value": 0.7422680412371134
+  },
+  "INTC": {
+   "fpe": 32.3625,
+   "last": 56.5562,
+   "quality": -0.9896907216494846,
+   "quant": -0.6439003436426117,
+   "trend": -0.34707903780068733,
+   "value": -0.8917525773195876
+  },
+  "INTU": {
+   "fpe": 11.8064,
+   "last": 277.65,
+   "quality": 0.14432989690721648,
+   "quant": -0.008591065292096231,
+   "trend": -0.36769759450171824,
+   "value": 0.5567010309278351
+  },
+  "ISRG": {
+   "fpe": 34.2466,
+   "last": 431.02,
+   "quality": 0.17010309278350516,
+   "quant": -0.23539518900343642,
+   "trend": -0.07903780068728523,
+   "value": -0.9536082474226804
+  },
+  "ITUB": {
+   "fpe": 10.1729,
+   "last": 7.73,
+   "quality": 0.2577319587628866,
+   "quant": 0.18986254295532645,
+   "trend": -0.08934707903780074,
+   "value": 0.6804123711340206
+  },
+  "ITW": {
+   "fpe": 22.6757,
+   "last": 285.08,
+   "quality": 0.4742268041237114,
+   "quant": -0.06271477663230242,
+   "trend": -0.15120274914089346,
+   "value": -0.4226804123711341
+  },
+  "JCI": {
+   "fpe": 21.8341,
+   "last": 139.59,
+   "quality": -0.1804123711340206,
+   "quant": -0.1877147766323024,
+   "trend": -0.1099656357388316,
+   "value": -0.35051546391752586
+  },
+  "JNJ": {
+   "fpe": 23.0947,
+   "last": 274.3,
+   "quality": 0.1030927835051546,
+   "quant": -0.029209621993127183,
+   "trend": 0.12714776632302405,
+   "value": -0.47422680412371143
+  },
+  "JPM": {
+   "fpe": 12.3916,
+   "last": 320.4505,
+   "quality": 0.28350515463917525,
+   "quant": 0.10781786941580758,
+   "trend": -0.1683848797250859,
+   "value": 0.48453608247422686
+  },
+  "KKR": {
+   "fpe": 12.5628,
+   "last": 95.7,
+   "quality": -0.7938144329896908,
+   "quant": -0.24914089347079038,
+   "trend": -0.3333333333333333,
+   "value": 0.4639175257731959
+  },
+  "KLAC": {
+   "fpe": 23.4192,
+   "last": 139.5759,
+   "quality": 0.8402061855670103,
+   "quant": -0.21176975945017182,
+   "trend": -0.5910652920962199,
+   "value": -0.5051546391752577
+  },
+  "KMI": {
+   "fpe": 20.202,
+   "last": 32.0,
+   "quality": -0.32474226804123707,
+   "quant": -0.21950171821305842,
+   "trend": -0.14776632302405499,
+   "value": -0.25773195876288657
+  },
+  "KO": {
+   "fpe": 27.7008,
+   "last": 97.02,
+   "quality": 0.5257731958762887,
+   "quant": 0.17783505154639176,
+   "trend": 0.48453608247422686,
+   "value": -0.7835051546391754
+  },
+  "LIN": {
+   "fpe": 26.8097,
+   "last": 526.0,
+   "quality": -0.046391752577319534,
+   "quant": -0.11554982817869412,
+   "trend": 0.14776632302405499,
+   "value": -0.7113402061855669
+  },
+  "LLY": {
+   "fpe": 27.5482,
+   "last": 1397.26,
+   "quality": 0.8762886597938144,
+   "quant": 0.4097938144329897,
+   "trend": 0.7628865979381443,
+   "value": -0.7628865979381443
+  },
+  "LMT": {
+   "fpe": 17.8253,
+   "last": 600.2092,
+   "quality": 0.03608247422680411,
+   "quant": 0.07259450171821309,
+   "trend": 0.13745704467353956,
+   "value": -0.020618556701030855
+  },
+  "LRCX": {
+   "fpe": 19.1571,
+   "last": 194.1,
+   "quality": 0.731958762886598,
+   "quant": -0.05884879725085909,
+   "trend": -0.3986254295532646,
+   "value": -0.17010309278350522
+  },
+  "MA": {
+   "fpe": 28.49,
+   "last": 663.0,
+   "quality": 0.9587628865979381,
+   "quant": 0.36855670103092786,
+   "trend": 0.6804123711340208,
+   "value": -0.8453608247422681
+  },
+  "MCO": {
+   "fpe": 25.5754,
+   "last": 497.51,
+   "quality": 0.7989690721649485,
+   "quant": 0.05197594501718214,
+   "trend": 0.0343642611683849,
+   "value": -0.6597938144329898
+  },
+  "MDLZ": {
+   "fpe": 20.0401,
+   "last": 67.69,
+   "quality": -0.44845360824742264,
+   "quant": 0.035652920962199325,
+   "trend": 0.41924398625429554,
+   "value": -0.24742268041237114
+  },
+  "MDT": {
+   "fpe": 16.0514,
+   "last": 96.48,
+   "quality": -0.4742268041237113,
+   "quant": 0.14862542955326455,
+   "trend": 0.4673539518900343,
+   "value": 0.134020618556701
+  },
+  "MELI": {
+   "fpe": 26.5957,
+   "last": 1560.01,
+   "quality": -0.31958762886597936,
+   "quant": -0.390893470790378,
+   "trend": -0.27147766323024053,
+   "value": -0.7010309278350515
+  },
+  "META": {
+   "fpe": 17.6678,
+   "last": 626.5,
+   "quality": 0.5257731958762887,
+   "quant": 0.1718213058419244,
+   "trend": 0.08591065292096219,
+   "value": -0.010309278350515427
+  },
+  "MFG": {
+   "fpe": 11.0497,
+   "last": 9.62,
+   "quality": 0.05670103092783502,
+   "quant": 0.08376288659793815,
+   "trend": -0.17525773195876285,
+   "value": 0.6288659793814433
+  },
+  "MMM": {
+   "fpe": 19.1205,
+   "last": 192.0,
+   "quality": 0.288659793814433,
+   "quant": 0.3221649484536083,
+   "trend": 0.577319587628866,
+   "value": -0.15463917525773185
+  },
+  "MNST": {
+   "fpe": 32.7869,
+   "last": 42.53,
+   "quality": 0.15979381443298973,
+   "quant": -0.36812714776632305,
+   "trend": -0.3573883161512028,
+   "value": -0.9175257731958764
+  },
+  "MPC": {
+   "fpe": 4.8709,
+   "last": 360.01,
+   "quality": 0.025773195876288624,
+   "quant": 0.5390893470790379,
+   "trend": 0.5704467353951891,
+   "value": 0.9896907216494846
+  },
+  "MRK": {
+   "fpe": 15.6006,
+   "last": 140.4,
+   "quality": -0.9072164948453608,
+   "quant": -0.165807560137457,
+   "trend": 0.0343642611683849,
+   "value": 0.17525773195876293
+  },
+  "MRSH": {
+   "fpe": 18.9036,
+   "last": 217.0,
+   "quality": 0.0,
+   "quant": 0.334192439862543,
+   "trend": 0.7353951890034365,
+   "value": -0.134020618556701
+  },
+  "MRVL": {
+   "fpe": 17.5747,
+   "last": 138.88,
+   "quality": 0.09793814432989689,
+   "quant": -0.1559278350515464,
+   "trend": -0.36082474226804123,
+   "value": 0.0
+  },
+  "MS": {
+   "fpe": 12.21,
+   "last": 171.1,
+   "quality": 0.1494845360824742,
+   "quant": -0.07173539518900347,
+   "trend": -0.4707903780068729,
+   "value": 0.5051546391752577
+  },
+  "MSFT": {
+   "fpe": 24.2718,
+   "last": 499.54,
+   "quality": 0.6134020618556701,
+   "quant": 0.1451890034364261,
+   "trend": 0.2646048109965635,
+   "value": -0.5618556701030928
+  },
+  "MSI": {
+   "fpe": 27.7778,
+   "last": 543.51,
+   "quality": 0.365979381443299,
+   "quant": 0.3397766323024055,
+   "trend": 0.8934707903780069,
+   "value": -0.7938144329896908
+  },
+  "MU": {
+   "fpe": 3.4554,
+   "last": 633.5,
+   "quality": 0.9226804123711341,
+   "quant": 0.38273195876288657,
+   "trend": -0.19587628865979387,
+   "value": 1.0
+  },
+  "MUFG": {
+   "fpe": 12.1507,
+   "last": 20.08,
+   "quality": 0.11855670103092786,
+   "quant": 0.1447594501718213,
+   "trend": -0.02749140893470788,
+   "value": 0.5154639175257731
+  },
+  "NEE": {
+   "fpe": 19.8807,
+   "last": 85.14,
+   "quality": 0.40206185567010305,
+   "quant": 0.04939862542955325,
+   "trend": 0.013745704467353978,
+   "value": -0.231958762886598
+  },
+  "NEM": {
+   "fpe": 9.8135,
+   "last": 106.2,
+   "quality": 0.5309278350515464,
+   "quant": 0.19974226804123713,
+   "trend": -0.22680412371134015,
+   "value": 0.7216494845360825
+  },
+  "NFLX": {
+   "fpe": 15.873,
+   "last": 60.0,
+   "quality": 0.634020618556701,
+   "quant": -0.03479381443298968,
+   "trend": -0.46391752577319584,
+   "value": 0.15463917525773196
+  },
+  "NOC": {
+   "fpe": 18.315,
+   "last": 559.07,
+   "quality": -0.18556701030927836,
+   "quant": -0.16408934707903777,
+   "trend": -0.19931271477663223,
+   "value": -0.07216494845360821
+  },
+  "NOW": {
+   "fpe": 19.1571,
+   "last": 93.8223,
+   "quality": -0.654639175257732,
+   "quant": -0.24398625429553267,
+   "trend": -0.07560137457044673,
+   "value": -0.17010309278350522
+  },
+  "NSC": {
+   "fpe": 22.7273,
+   "last": 326.5,
+   "quality": -0.010309278350515427,
+   "quant": -0.09321305841924397,
+   "trend": 0.03780068728522338,
+   "value": -0.4381443298969072
+  },
+  "NVDA": {
+   "fpe": 8.9366,
+   "last": 151.8886,
+   "quality": 0.9432989690721649,
+   "quant": 0.311426116838488,
+   "trend": -0.2508591065292096,
+   "value": 0.8041237113402062
+  },
+  "NVO": {
+   "fpe": 12.2549,
+   "last": 40.67,
+   "quality": 0.7268041237113402,
+   "quant": -0.021048109965635747,
+   "trend": -0.6529209621993127,
+   "value": 0.4948453608247423
+  },
+  "NVS": {
+   "fpe": 15.5039,
+   "last": 153.64,
+   "quality": 0.05154639175257736,
+   "quant": 0.002147766323024068,
+   "trend": -0.11683848797250858,
+   "value": 0.19072164948453607
+  },
+  "ORCL": {
+   "fpe": 12.7065,
+   "last": 107.85,
+   "quality": 0.5,
+   "quant": -0.17482817869415812,
+   "trend": -0.8213058419243987,
+   "value": 0.44329896907216493
+  },
+  "PDD": {
+   "fpe": 6.9832,
+   "last": 89.4345,
+   "quality": 0.0670103092783505,
+   "quant": 0.15764604810996563,
+   "trend": -0.18213058419243988,
+   "value": 0.9278350515463918
+  },
+  "PEP": {
+   "fpe": 16.6667,
+   "last": 143.624,
+   "quality": 0.07731958762886593,
+   "quant": 0.06400343642611682,
+   "trend": 0.048109965635738806,
+   "value": 0.08247422680412375
+  },
+  "PFE": {
+   "fpe": 9.5511,
+   "last": 28.43,
+   "quality": -0.36082474226804123,
+   "quant": 0.10652920962199312,
+   "trend": 0.02749140893470788,
+   "value": 0.731958762886598
+  },
+  "PG": {
+   "fpe": 24.9377,
+   "last": 172.38,
+   "quality": 0.15463917525773196,
+   "quant": 0.26202749140893467,
+   "trend": 0.7560137457044673,
+   "value": -0.6185567010309279
+  },
+  "PGR": {
+   "fpe": 14.5773,
+   "last": 238.05,
+   "quality": -0.010309278350515483,
+   "quant": 0.14089347079037806,
+   "trend": 0.14776632302405504,
+   "value": 0.27835051546391754
+  },
+  "PH": {
+   "fpe": 24.2718,
+   "last": 905.6,
+   "quality": 0.030927835051546337,
+   "quant": -0.31829896907216493,
+   "trend": -0.37113402061855666,
+   "value": -0.5618556701030928
+  },
+  "PLD": {
+   "fpe": 23.2558,
+   "last": 127.95,
+   "quality": -0.24226804123711337,
+   "quant": -0.5146048109965635,
+   "trend": -0.6632302405498282,
+   "value": -0.4896907216494846
+  },
+  "PNC": {
+   "fpe": 10.2775,
+   "last": 222.99,
+   "quality": 0.010309278350515427,
+   "quant": 0.01975945017182129,
+   "trend": -0.29553264604810997,
+   "value": 0.6597938144329897
+  },
+  "PSX": {
+   "fpe": 7.3421,
+   "last": 241.8,
+   "quality": -0.15463917525773196,
+   "quant": 0.37800687285223367,
+   "trend": 0.37457044673539525,
+   "value": 0.9175257731958762
+  },
+  "PWR": {
+   "fpe": 26.455,
+   "last": 586.0,
+   "quality": -0.5360824742268041,
+   "quant": -0.6301546391752577,
+   "trend": -0.6494845360824743,
+   "value": -0.6855670103092784
+  },
+  "QCOM": {
+   "fpe": 17.5439,
+   "last": 172.25,
+   "quality": 0.654639175257732,
+   "quant": -0.0502577319587629,
+   "trend": -0.4329896907216495,
+   "value": 0.010309278350515427
+  },
+  "RCL": {
+   "fpe": 15.1745,
+   "last": 317.93,
+   "quality": 0.37628865979381443,
+   "quant": 0.4179553264604811,
+   "trend": 0.5292096219931272,
+   "value": 0.23711340206185572
+  },
+  "REGN": {
+   "fpe": 13.8889,
+   "last": 989.16,
+   "quality": 0.09278350515463918,
+   "quant": 0.5850515463917526,
+   "trend": 0.9484536082474228,
+   "value": 0.35051546391752575
+  },
+  "RIO": {
+   "fpe": 9.1408,
+   "last": 76.2,
+   "quality": 0.005154639175257769,
+   "quant": 0.01589347079037802,
+   "trend": -0.36769759450171824,
+   "value": 0.7938144329896908
+  },
+  "ROST": {
+   "fpe": 25.0,
+   "last": 223.02,
+   "quality": 0.025773195876288624,
+   "quant": -0.343213058419244,
+   "trend": -0.3848797250859106,
+   "value": -0.6288659793814433
+  },
+  "RSG": {
+   "fpe": 31.5457,
+   "last": 254.01,
+   "quality": -0.24226804123711332,
+   "quant": 0.11469072164948454,
+   "trend": 0.7835051546391752,
+   "value": -0.865979381443299
+  },
+  "RTX": {
+   "fpe": 24.5098,
+   "last": 197.1078,
+   "quality": -0.634020618556701,
+   "quant": -0.47465635738831613,
+   "trend": -0.3333333333333333,
+   "value": -0.597938144329897
+  },
+  "RY": {
+   "fpe": 15.3139,
+   "last": 189.42,
+   "quality": 0.24226804123711343,
+   "quant": 0.04896907216494843,
+   "trend": -0.13402061855670108,
+   "value": 0.22164948453608246
+  },
+  "SAP": {
+   "fpe": 22.6244,
+   "last": 213.04,
+   "quality": -0.07216494845360827,
+   "quant": 0.14175257731958757,
+   "trend": 0.5257731958762886,
+   "value": -0.41237113402061865
+  },
+  "SCHW": {
+   "fpe": 11.8343,
+   "last": 94.49,
+   "quality": 0.4793814432989691,
+   "quant": 0.11726804123711344,
+   "trend": -0.2783505154639175,
+   "value": 0.5463917525773196
+  },
+  "SHEL": {
+   "fpe": 7.6278,
+   "last": 95.96,
+   "quality": -0.44329896907216493,
+   "quant": 0.3737113402061855,
+   "trend": 0.5154639175257731,
+   "value": 0.9072164948453608
+  },
+  "SHW": {
+   "fpe": 27.1739,
+   "last": 363.0,
+   "quality": 0.11855670103092786,
+   "quant": 0.01975945017182132,
+   "trend": 0.34364261168384885,
+   "value": -0.7268041237113403
+  },
+  "SLB": {
+   "fpe": 15.3139,
+   "last": 49.3,
+   "quality": -0.61340206185567,
+   "quant": -0.21993127147766323,
+   "trend": -0.24398625429553264,
+   "value": 0.22164948453608246
+  },
+  "SMFG": {
+   "fpe": 11.976,
+   "last": 22.93,
+   "quality": -0.18041237113402064,
+   "quant": -0.07345360824742267,
+   "trend": -0.31958762886597936,
+   "value": 0.5257731958762887
+  },
+  "SNPS": {
+   "fpe": 22.3214,
+   "last": 422.8,
+   "quality": -0.8969072164948454,
+   "quant": -0.4149484536082474,
+   "trend": -0.1958762886597938,
+   "value": -0.3711340206185567
+  },
+  "SO": {
+   "fpe": 19.305,
+   "last": 95.01,
+   "quality": -0.38659793814432986,
+   "quant": -0.16709621993127144,
+   "trend": -0.04810996563573877,
+   "value": -0.18556701030927836
+  },
+  "SONY": {
+   "fpe": 18.8324,
+   "last": 27.69,
+   "quality": -0.7886597938144331,
+   "quant": 0.1653780068728522,
+   "trend": 0.7869415807560137,
+   "value": -0.12371134020618557
+  },
+  "SPG": {
+   "fpe": 35.2113,
+   "last": 235.0,
+   "quality": 0.9278350515463918,
+   "quant": 0.3062714776632302,
+   "trend": 0.6357388316151202,
+   "value": -0.9742268041237114
+  },
+  "SPGI": {
+   "fpe": 22.4719,
+   "last": 462.47,
+   "quality": 0.21134020618556704,
+   "quant": 0.2620274914089348,
+   "trend": 0.6116838487972509,
+   "value": -0.38659793814432986
+  },
+  "SPOT": {
+   "fpe": 35.2113,
+   "last": 620.0,
+   "quality": 0.05670103092783502,
+   "quant": 0.006013745704467291,
+   "trend": 0.4707903780068728,
+   "value": -0.9742268041237114
+  },
+  "STX": {
+   "fpe": 12.5313,
+   "last": 500.65,
+   "quality": 0.7371134020618557,
+   "quant": 0.12414089347079038,
+   "trend": -0.35738831615120276,
+   "value": 0.4742268041237113
+  },
+  "SU": {
+   "fpe": 6.169,
+   "last": 65.64,
+   "quality": -0.02577319587628868,
+   "quant": 0.43170103092783507,
+   "trend": 0.39175257731958757,
+   "value": 0.9690721649484536
+  },
+  "SYK": {
+   "fpe": 20.5339,
+   "last": 332.67,
+   "quality": -0.28350515463917525,
+   "quant": -0.2358247422680412,
+   "trend": -0.17525773195876285,
+   "value": -0.30927835051546393
+  },
+  "T": {
+   "fpe": 8.8889,
+   "last": 22.95,
+   "quality": -0.5051546391752577,
+   "quant": -0.20704467353951894,
+   "trend": -0.5738831615120276,
+   "value": 0.8247422680412371
+  },
+  "TAK": {
+   "fpe": 14.0647,
+   "last": 23.03,
+   "quality": -0.8659793814432989,
+   "quant": 0.29810996563573877,
+   "trend": 0.8694158075601374,
+   "value": 0.31958762886597936
+  },
+  "TD": {
+   "fpe": 15.015,
+   "last": 116.91,
+   "quality": -0.061855670103092786,
+   "quant": 0.07903780068728525,
+   "trend": 0.0652920962199313,
+   "value": 0.24742268041237114
+  },
+  "TGT": {
+   "fpe": 18.622,
+   "last": 172.39,
+   "quality": -0.28865979381443296,
+   "quant": 0.24226804123711335,
+   "trend": 0.6804123711340205,
+   "value": -0.10309278350515472
+  },
+  "TJX": {
+   "fpe": 25.1889,
+   "last": 146.8,
+   "quality": 0.0515463917525773,
+   "quant": -0.3286082474226804,
+   "trend": -0.3608247422680413,
+   "value": -0.6443298969072164
+  },
+  "TMO": {
+   "fpe": 24.6305,
+   "last": 692.0,
+   "quality": -0.3350515463917525,
+   "quant": -0.06743986254295536,
+   "trend": 0.33676975945017174,
+   "value": -0.6082474226804124
+  },
+  "TMUS": {
+   "fpe": 11.7509,
+   "last": 166.28,
+   "quality": -0.2577319587628867,
+   "quant": -0.284364261168385,
+   "trend": -0.7285223367697595,
+   "value": 0.5773195876288659
+  },
+  "TRV": {
+   "fpe": 13.8122,
+   "last": 406.04,
+   "quality": 0.07731958762886604,
+   "quant": 0.2521477663230241,
+   "trend": 0.28522336769759454,
+   "value": 0.3608247422680413
+  },
+  "TSM": {
+   "fpe": 15.4083,
+   "last": 351.49,
+   "quality": 0.7371134020618557,
+   "quant": 0.1361683848797251,
+   "trend": -0.19931271477663234,
+   "value": 0.20618556701030932
+  },
+  "TT": {
+   "fpe": 22.8833,
+   "last": 409.23,
+   "quality": 0.08247422680412375,
+   "quant": -0.22465635738831613,
+   "trend": -0.2611683848797251,
+   "value": -0.45876288659793807
+  },
+  "TXN": {
+   "fpe": 23.753,
+   "last": 276.83,
+   "quality": 0.6391752577319587,
+   "quant": -0.016323024054982788,
+   "trend": -0.08934707903780063,
+   "value": -0.5257731958762886
+  },
+  "UBER": {
+   "fpe": 15.748,
+   "last": 67.2,
+   "quality": -0.6288659793814434,
+   "quant": -0.2895189003436426,
+   "trend": -0.3470790378006872,
+   "value": 0.1649484536082474
+  },
+  "UBS": {
+   "fpe": 10.6724,
+   "last": 45.65,
+   "quality": -0.21134020618556704,
+   "quant": -0.11211340206185566,
+   "trend": -0.44329896907216493,
+   "value": 0.6494845360824743
+  },
+  "UL": {
+   "fpe": 18.0505,
+   "last": 65.99,
+   "quality": 0.14432989690721654,
+   "quant": 0.02018900343642613,
+   "trend": -0.013745704467353903,
+   "value": -0.03608247422680422
+  },
+  "UNH": {
+   "fpe": 14.881,
+   "last": 348.83,
+   "quality": -0.5979381443298969,
+   "quant": -0.09020618556701032,
+   "trend": -0.010309278350515502,
+   "value": 0.25773195876288657
+  },
+  "UNP": {
+   "fpe": 20.7469,
+   "last": 301.0,
+   "quality": 0.5051546391752577,
+   "quant": 0.20962199312714777,
+   "trend": 0.32646048109965636,
+   "value": -0.31958762886597936
+  },
+  "UPS": {
+   "fpe": 14.0252,
+   "last": 112.155,
+   "quality": -0.288659793814433,
+   "quant": 0.26374570446735396,
+   "trend": 0.5017182130584192,
+   "value": 0.3402061855670103
+  },
+  "USB": {
+   "fpe": 10.0806,
+   "last": 58.96,
+   "quality": -0.010309278350515483,
+   "quant": 0.08075601374570449,
+   "trend": -0.17869415807560132,
+   "value": 0.6907216494845361
+  },
+  "V": {
+   "fpe": 28.2486,
+   "last": 424.575,
+   "quality": 0.8505154639175259,
+   "quant": 0.3350515463917526,
+   "trend": 0.6597938144329897,
+   "value": -0.8298969072164948
+  },
+  "VLO": {
+   "fpe": 6.4475,
+   "last": 332.15,
+   "quality": -0.0515463917525773,
+   "quant": 0.44673539518900346,
+   "trend": 0.4398625429553265,
+   "value": 0.9587628865979382
+  },
+  "VRTX": {
+   "fpe": 28.0899,
+   "last": 522.96,
+   "quality": 0.3195876288659794,
+   "quant": -0.140893470790378,
+   "trend": -0.03436426116838487,
+   "value": -0.8144329896907216
+  },
+  "VZ": {
+   "fpe": 8.9286,
+   "last": 47.2789,
+   "quality": -0.4020618556701031,
+   "quant": -0.09106529209621994,
+   "trend": -0.38831615120274915,
+   "value": 0.8144329896907216
+  },
+  "WDC": {
+   "fpe": 11.2108,
+   "last": 288.79,
+   "quality": 0.7577319587628866,
+   "quant": 0.13101374570446736,
+   "trend": -0.4261168384879725,
+   "value": 0.6185567010309279
+  },
+  "WFC": {
+   "fpe": 10.0604,
+   "last": 81.92,
+   "quality": -0.0824742268041237,
+   "quant": -0.0017182130584192518,
+   "trend": -0.3127147766323024,
+   "value": 0.7010309278350515
+  },
+  "WM": {
+   "fpe": 27.4725,
+   "last": 247.27,
+   "quality": -0.05670103092783507,
+   "quant": 0.005154639175257741,
+   "trend": 0.4123711340206186,
+   "value": -0.7474226804123711
+  },
+  "WMB": {
+   "fpe": 25.1889,
+   "last": 68.0,
+   "quality": 0.12886597938144334,
+   "quant": -0.3436426116838488,
+   "trend": -0.429553264604811,
+   "value": -0.6443298969072164
+  },
+  "WMT": {
+   "fpe": 40.0,
+   "last": 131.82,
+   "quality": -0.4072164948453609,
+   "quant": -0.0030068728522336524,
+   "trend": 0.6975945017182131,
+   "value": -1.0
+  },
+  "XOM": {
+   "fpe": 12.9534,
+   "last": 159.793,
+   "quality": -0.4639175257731959,
+   "quant": 0.14776632302405499,
+   "trend": 0.3161512027491409,
+   "value": 0.4226804123711341
+  }
+ },
+ "regime": {
+  "asof_bar": "2026-11-25",
+  "close": 716.7,
+  "exposure": 0.5,
+  "note": "inside or beyond the band: unchanged",
+  "ratio": 0.9775483055761166,
+  "sma200": 733.1607000000005,
+  "state": "RISK-OFF",
+  "status": "OK",
+  "tilt": {
+   "active": false,
+   "earnings_yield": 0.043293131908285064,
+   "note": "T-bills 4.20% vs SPY trailing earnings yield 4.33%",
+   "pe": 23.098352,
+   "tbill": 0.042,
+   "would_exposure": 0.5
+  }
+ },
+ "scans": [
+  {
+   "last_mcap": 70596295607.0,
+   "rows": 141,
+   "scan_id": "00000000-0000-4000-8000-ee6b376db0fe",
+   "total": 141,
+   "truncated": false
+  },
+  {
+   "last_mcap": 70596295607.0,
+   "rows": 196,
+   "scan_id": "00000000-0000-4000-8000-2e22f5b98056",
+   "total": 196,
+   "truncated": false
+  }
+ ],
+ "top25": [
+  "REGN",
+  "MPC",
+  "AMGN",
+  "VLO",
+  "SU",
+  "RCL",
+  "LLY",
+  "CNQ",
+  "MU",
+  "IBN",
+  "PSX",
+  "SHEL",
+  "EOG",
+  "MA",
+  "CB",
+  "ACN",
+  "MSI",
+  "V",
+  "MRSH",
+  "MMM",
+  "NVDA",
+  "SPG",
+  "TAK",
+  "EQNR",
+  "DIS"
+ ],
+ "universe": {
+  "real": {
+   "PBR": {
+    "count": 0,
+    "filter": "unavailable: fpe,ema50,ema200,adx",
+    "tag": "SCAN-GAP (unverified)"
+   }
+  },
+  "shadow": {}
+ },
+ "warnings": []
+}
