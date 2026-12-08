@@ -29,6 +29,12 @@ def natural_top(cands, score, sectors, slots, fixed=()):
     return out
 
 
+def margin_clears(margin, need):
+    """A swap needs a margin of MORE than `need`. Rounded first, so float noise cannot pass an exact tie
+    (0.15000000000000002 is 0.15)."""
+    return round(margin, 9) > need
+
+
 def decide_book(*, quant, top25, held_stocks, sectors, news=None, locks=None, universe=None,
                 frozen=False):
     """One book's stock decision. news=None means the quant-only shadow book.
@@ -122,7 +128,7 @@ def decide_book(*, quant, top25, held_stocks, sectors, news=None, locks=None, un
         tgt = min(targets, key=lambda s: (comp[s], qs[s], s))
         need = C.MARGIN_NEG_NEWS if ns.get(ch, 0) < 0 else C.MARGIN
         m = comp[ch] - comp[tgt]
-        ok = m > need
+        ok = margin_clears(m, need)
         tests.append(dict(held=tgt, challenger=ch, margin=m, need=need, result="REPLACE" if ok else "RETAIN"))
         if ok:
             current = [s for s in current if s != tgt] + [ch]

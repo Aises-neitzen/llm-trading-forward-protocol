@@ -42,6 +42,14 @@ The scorer tests import `monitor/scorer.py`, which needs the `anthropic` package
 - **Wording:** in `docs/`, "the user" means the author, who made and dated every decision recorded there.
 - **Branch names** (`ledger-data`, `monitor-data`) refer to branches of the private repository where pass bundles and scorer output are committed; the scripts expect that layout.
 
+## Changes since the initial release
+
+The code as first released with the paper is commit `801e226`.
+
+- **2026-12-08, swap margin at the exact threshold (`engine/decide.py`).** The rule is that a challenger must beat a holding by *more than* 0.15 (0.30 if its news is negative). The code compared raw floating-point numbers, so some exact ties passed (0.15 stored as 0.15000000000000002). The margin is now rounded to 9 decimals before the comparison, with two new tests. The slip was found in a counterfactual replay during the routine audit. No live decision was affected: every Book B pass from 2026-11-16 to 2026-12-08 was replayed with the old and the fixed engine, with the same result. The rule itself is unchanged.
+
+Other engine changes made since the release are not included here.
+
 ## Licence
 
 MIT. See `LICENSE`.

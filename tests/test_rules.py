@@ -1,8 +1,9 @@
 """Unit tests for individual spec rules."""
 from datetime import datetime, timezone
+from fractions import Fraction
 import pytest
 
-from engine import news as N, decide as D, execute as X
+from engine import config as C, news as N, decide as D, execute as X
 
 NOW = datetime(2026, 11, 12, 18, 0, tzinfo=timezone.utc)
 
@@ -129,6 +130,40 @@ def test_negative_news_challenger_needs_030():
     r = D.decide_book(quant=q, top25=list(q), held_stocks=HELD, sectors=SECT, news=nw)
     t = {x["challenger"]: x for x in r["tests"]}
     assert t["X1"]["need"] == 0.30
+
+
+def test_margin_rule_matches_exact_arithmetic():
+    """2026-12-08: an exact 0.15 passed as 0.15000000000000002. Every pair of ranks (half ranks = ties) and news
+    values must give the same answer as exact fractions, for both thresholds, real and shadow."""
+    news_vals = sorted({d * w for d in (-1, 0, 1) for w in C.CONF_WEIGHT.values()})
+    fr = lambda x: Fraction(str(x))
+    ties = 0
+    for n in (12, 21, 25, 26, 27, 31):
+        for d in range(0, 2 * (n - 1) + 1):              # rank distance in half ranks
+            hi, lo = 1.0, 1 - d / (n - 1)
+            for wq, pairs in ((C.W_QUANT, [(a, b) for a in news_vals for b in news_vals]), (1.0, [(0, 0)])):
+                for a, b in pairs:
+                    need = C.MARGIN_NEG_NEWS if a < 0 else C.MARGIN
+                    exact = fr(wq) * Fraction(d, n - 1) + fr(C.W_NEWS) * (fr(a) - fr(b))
+                    m = (wq * hi + C.W_NEWS * a) - (wq * lo + C.W_NEWS * b)
+                    ties += exact == fr(need)
+                    assert D.margin_clears(m, need) == (exact > fr(need)), (n, d, a, b)
+    assert ties > 0
+
+
+def test_swap_at_exactly_the_threshold_is_retained():
+    """Real book, pool of 25, same news: 3 ranks apart is 0.6 * 0.25 = exactly 0.15."""
+    for start in range(22):
+        names = [f"S{i:02d}" for i in range(25)]
+        ch, held = names[start], names[start + 3]
+        q = {s: {"quant": 1 - i / 100} for i, s in enumerate(names)}
+        nw = {s: dict(catalyst_type="OTHER_COMPANY_SPECIFIC" if s == ch else "NO_MATERIAL_NEWS", direction=0,
+                      confidence="MEDIUM", news_scaled=0.0) for s in names}
+        others = [s for s in names if s not in (ch, held)][:9]
+        r = D.decide_book(quant=q, top25=names, held_stocks=others + [held], sectors={s: s for s in names}, news=nw)
+        for t in r["tests"]:
+            if t["held"] == held:
+                assert t["margin"] == pytest.approx(0.15) and t["result"] == "RETAIN", start
 
 
 def test_challenger_guard_and_anti_reversal():
