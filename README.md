@@ -2,7 +2,7 @@
 
 Code and specifications accompanying the working paper
 
-> Sayid Lebongwo (2026). *Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems.* Working paper, version 1 (methodology). SSRN abstract 7778498: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778498 (under SSRN review at the time of posting).
+> Sayid Lebongwo (2026). *Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems.* Working paper, version 1.2 (methodology). SSRN abstract 7778498, posted December 2026: [papers.ssrn.com/sol3/papers.cfm?abstract_id=7778498](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778498). Free to read. Results will appear in a separate paper after the pre-registered verdict (2027-01-11).
 
 The paper describes a paper-trading system in which a large language model only *reads* (filings, headlines, earnings) and deterministic code makes every decision, evaluated forward-only against pre-registered gates. This repository holds the decision engine, the news scorer, the audit and replay tools, the gate specifications, and test fixtures built from two real passes.
 
